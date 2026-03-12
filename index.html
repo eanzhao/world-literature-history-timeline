@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>世界文学史 — 从古代到当代的文学旅程</title>
+<meta name="description" content="交互式世界文学史时间线：涵盖8个文学时期、94位作家、248部作品，从古代文学到当代文学的完整旅程。">
+
+<!-- Fonts -->
+<link href="https://api.fontshare.com/v2/css?f[]=erode@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" onclick="scrollToTop(event)">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="3" y="4" width="14" height="20" rx="1.5" />
+          <path d="M7 9h6M7 13h6M7 17h4" stroke-linecap="round" />
+          <rect x="11" y="6" width="14" height="18" rx="1.5" fill="var(--color-bg)" />
+          <path d="M15 11h6M15 15h6M15 19h4" stroke-linecap="round" />
+        </svg>
+        <span class="header__title">文学史<span> — 世界文学时间线</span></span>
+      </a>
+      <div class="header__nav">
+        <button class="header__nav-btn active" data-view="timeline" onclick="setView('timeline')">时间线</button>
+        <button class="header__nav-btn" data-view="all" onclick="setView('all')">全部</button>
+        <button class="theme-toggle" data-theme-toggle aria-label="切换主题">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container" id="hero">
+    <p class="hero__subtitle">交互式世界文学史</p>
+    <h1 class="hero__title">五千年文学长河</h1>
+    <p class="hero__desc">从美索不达米亚的楔形文字到当代的魔幻现实主义，纵览人类文明中最伟大的文学传统、作家与作品。</p>
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <div class="hero__stat-num" id="stat-eras">8</div>
+        <div class="hero__stat-label">文学时期</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num" id="stat-authors">94</div>
+        <div class="hero__stat-label">作家</div>
+      </div>
+      <div class="hero__stat">
+        <div class="hero__stat-num" id="stat-works">248</div>
+        <div class="hero__stat-label">作品</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search & Filter -->
+  <div class="container">
+    <div class="search-wrapper">
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" id="search-input" placeholder="搜索作家、作品、国籍..." oninput="handleSearch()" />
+      </div>
+    </div>
+    <div class="filters">
+      <select class="filter-select" id="filter-region" onchange="handleFilter()">
+        <option value="">所有地区</option>
+      </select>
+      <select class="filter-select" id="filter-genre" onchange="handleFilter()">
+        <option value="">所有体裁</option>
+      </select>
+      <span class="results-count" id="results-count"></span>
+    </div>
+  </div>
+
+  <!-- Era Navigation -->
+  <nav class="era-nav" id="era-nav">
+    <div class="era-nav__scroll" id="era-chips"></div>
+  </nav>
+
+  <!-- Main Timeline -->
+  <main class="container" id="main-content">
+    <div class="timeline" id="timeline"></div>
+    <div class="empty-state" id="empty-state" style="display:none;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+      <h3 class="empty-state__title">未找到匹配结果</h3>
+      <p>尝试调整搜索词或筛选条件</p>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+    <div class="modal" id="modal" onclick="event.stopPropagation()">
+      <button class="modal__close" onclick="closeModalDirect()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal__header" id="modal-header"></div>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" onclick="scrollToTop(event)" aria-label="回到顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer container">
+    <p>世界文学史互动时间线 — 涵盖 8 个文学时期 · 94 位作家 · 248 部作品</p>
+    <div class="footer__links">
+      <a href="https://www.gutenberg.org" target="_blank" rel="noopener noreferrer">Project Gutenberg</a>
+      <span>·</span>
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

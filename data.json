@@ -1,0 +1,3771 @@
+{
+  "eras": [
+    {
+      "id": "ancient",
+      "name_zh": "古代文学",
+      "name_en": "Ancient Literature",
+      "period": "前3000年 - 公元476年",
+      "start_year": -3000,
+      "end_year": 476,
+      "description_zh": "古代文学是人类文明最早的书面表达，涵盖美索不达米亚的楔形文字史诗、古埃及的宗教与智慧文学、古希腊的戏剧与哲学、古罗马的诗歌与散文、古印度的梵文史诗，以及中国先秦至汉代的诗歌与历史著作。这一时期奠定了世界文学的基本体裁与主题。",
+      "color": "#C0874F",
+      "regions": [
+        "美索不达米亚",
+        "古埃及",
+        "古希腊",
+        "古罗马",
+        "古印度",
+        "古中国"
+      ],
+      "movements": [
+        {
+          "name_zh": "史诗传统",
+          "name_en": "Epic Tradition",
+          "description_zh": "以英雄神话为核心的长篇叙事诗，口头流传后逐渐书面化，代表人类最早的文学形式之一。"
+        },
+        {
+          "name_zh": "古典戏剧",
+          "name_en": "Classical Drama",
+          "description_zh": "古希腊悲剧与喜剧在城邦宗教节庆中兴起，探讨命运、道德与人性，对西方戏剧影响深远。"
+        },
+        {
+          "name_zh": "哲学散文",
+          "name_en": "Philosophical Prose",
+          "description_zh": "以苏格拉底对话录为代表，将哲学思辨以文学对话形式呈现，兼具思想深度与文学美感。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "荷马",
+          "name_en": "Homer",
+          "birth_year": -800,
+          "death_year": -701,
+          "nationality_zh": "古希腊",
+          "nationality_en": "Ancient Greece",
+          "style_zh": "史诗诗歌，口头文学传统，六音步诗行",
+          "bio_zh": "古希腊最伟大的史诗诗人，被认为是《伊利亚特》与《奥德赛》的作者。其真实身份至今存疑，或为多位行吟诗人集体创作的象征。荷马史诗是西方文学的源头，对欧洲文学传统产生了无与伦比的影响。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "伊利亚特",
+              "title_en": "Iliad",
+              "year": -750,
+              "genre_zh": "史诗",
+              "description_zh": "描述特洛伊战争第十年间阿喀琉斯的愤怒及其后果的史诗，共24卷，约15693行。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/6130",
+              "public_domain": true
+            },
+            {
+              "title_zh": "奥德赛",
+              "title_en": "Odyssey",
+              "year": -725,
+              "genre_zh": "史诗",
+              "description_zh": "叙述希腊英雄奥德修斯特洛伊战争结束后历经十年艰险回乡的史诗，共24卷。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1727",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "索福克勒斯",
+          "name_en": "Sophocles",
+          "birth_year": -497,
+          "death_year": -406,
+          "nationality_zh": "古希腊",
+          "nationality_en": "Ancient Greece",
+          "style_zh": "悲剧，引入第三位演员，注重人物心理刻画",
+          "bio_zh": "古希腊三大悲剧诗人之一，雅典戏剧黄金时代的代表人物。他一生创作超过120部戏剧，现存7部完整作品。以《俄狄浦斯王》为代表，深刻探讨命运与自由意志的冲突。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "俄狄浦斯王",
+              "title_en": "Oedipus Rex",
+              "year": -429,
+              "genre_zh": "悲剧",
+              "description_zh": "叙述底比斯国王俄狄浦斯发现自己无意中杀父娶母的命运悲剧，被亚里士多德誉为悲剧典范。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/31",
+              "public_domain": true
+            },
+            {
+              "title_zh": "安提戈涅",
+              "title_en": "Antigone",
+              "year": -441,
+              "genre_zh": "悲剧",
+              "description_zh": "探讨神法与人法冲突的悲剧，安提戈涅坚持为兄弟举行葬礼而对抗国王克瑞翁的命令。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/31",
+              "public_domain": true
+            },
+            {
+              "title_zh": "埃阿斯",
+              "title_en": "Ajax",
+              "year": -450,
+              "genre_zh": "悲剧",
+              "description_zh": "描述希腊英雄埃阿斯因失去阿喀琉斯铠甲而精神失常并自杀的悲剧故事。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/31",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "欧里庇得斯",
+          "name_en": "Euripides",
+          "birth_year": -480,
+          "death_year": -406,
+          "nationality_zh": "古希腊",
+          "nationality_en": "Ancient Greece",
+          "style_zh": "悲剧，写实主义，关注女性与边缘人物心理",
+          "bio_zh": "古希腊三大悲剧诗人之一，其作品以写实主义和心理深度见长，现存19部戏剧。他的作品对后世欧洲戏剧影响深远，尤其是对女性心理的细腻描绘开创了新的创作方向。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "美狄亚",
+              "title_en": "Medea",
+              "year": -431,
+              "genre_zh": "悲剧",
+              "description_zh": "描写被丈夫抛弃的科尔喀斯公主美狄亚出于复仇杀死自己孩子的悲剧，是古希腊戏剧中最震撼人心的作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/35723",
+              "public_domain": true
+            },
+            {
+              "title_zh": "特洛伊妇女",
+              "title_en": "The Trojan Women",
+              "year": -415,
+              "genre_zh": "悲剧",
+              "description_zh": "描写特洛伊陷落后幸存妇女遭受的苦难，是古代最具反战精神的戏剧作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8418",
+              "public_domain": true
+            },
+            {
+              "title_zh": "酒神的伴侣",
+              "title_en": "The Bacchae",
+              "year": -405,
+              "genre_zh": "悲剧",
+              "description_zh": "以酒神狄俄尼索斯降临底比斯为主线，探讨理性与非理性、文明与自然本能的冲突。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8418",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "阿里斯托芬",
+          "name_en": "Aristophanes",
+          "birth_year": -446,
+          "death_year": -386,
+          "nationality_zh": "古希腊",
+          "nationality_en": "Ancient Greece",
+          "style_zh": "喜剧，政治讽刺，语言幽默辛辣",
+          "bio_zh": "古希腊喜剧之父，雅典旧喜剧的最重要代表。他的作品以政治讽刺和社会批评著称，现存11部完整喜剧，通过幽默手法批判战争、民主政治的弊病及当时的知识分子。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "云",
+              "title_en": "The Clouds",
+              "year": -423,
+              "genre_zh": "喜剧",
+              "description_zh": "以苏格拉底为讽刺对象，嘲笑雅典诡辩之风和新式教育，是古希腊喜剧的代表作之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2562",
+              "public_domain": true
+            },
+            {
+              "title_zh": "鸟",
+              "title_en": "The Birds",
+              "year": -414,
+              "genre_zh": "喜剧",
+              "description_zh": "描写两位雅典人与鸟类合作建立空中城邦、挑战奥林匹斯众神权威的奇幻喜剧。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2562",
+              "public_domain": true
+            },
+            {
+              "title_zh": "和平",
+              "title_en": "Peace",
+              "year": -421,
+              "genre_zh": "喜剧",
+              "description_zh": "一部鲜明的反战喜剧，描述农民特里盖俄斯骑巨大屎壳郎升天拯救和平女神的故事。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2562",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "柏拉图",
+          "name_en": "Plato",
+          "birth_year": -428,
+          "death_year": -348,
+          "nationality_zh": "古希腊",
+          "nationality_en": "Ancient Greece",
+          "style_zh": "哲学对话录，理性分析，神话与论证并用",
+          "bio_zh": "古希腊哲学家，苏格拉底的学生，亚里士多德的老师。以对话录形式著述，将哲学探讨提升为一种文学艺术。其作品对西方哲学与文学思想影响至深，尤其是理念论和对理想国家的构想。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "理想国",
+              "title_en": "The Republic",
+              "year": -380,
+              "genre_zh": "哲学对话",
+              "description_zh": "柏拉图最重要的政治哲学著作，通过苏格拉底对话探讨正义、理想城邦与哲学王的概念。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1497",
+              "public_domain": true
+            },
+            {
+              "title_zh": "会饮篇",
+              "title_en": "Symposium",
+              "year": -385,
+              "genre_zh": "哲学对话",
+              "description_zh": "以宴会上众人赞美爱神厄洛斯为框架，探讨爱与美的本质，苏格拉底借女先知狄俄提玛之口阐述爱的阶梯理论。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1600",
+              "public_domain": true
+            },
+            {
+              "title_zh": "苏格拉底的申辩",
+              "title_en": "Apology",
+              "year": -399,
+              "genre_zh": "哲学对话",
+              "description_zh": "记载苏格拉底在雅典法庭上为自己辩护的演说，是了解苏格拉底哲学思想和人格的核心文本。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1656",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "维吉尔",
+          "name_en": "Virgil",
+          "birth_year": -70,
+          "death_year": -19,
+          "nationality_zh": "古罗马",
+          "nationality_en": "Ancient Rome",
+          "style_zh": "史诗，牧歌，六音步诗行，雄浑典雅",
+          "bio_zh": "古罗马最伟大的诗人，奥古斯都时代的文学核心人物。《埃涅阿斯纪》是罗马民族史诗，将罗马建国与特洛伊传说相连接，成为拉丁文学的巅峰之作。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "埃涅阿斯纪",
+              "title_en": "Aeneid",
+              "year": -19,
+              "genre_zh": "史诗",
+              "description_zh": "叙述特洛伊英雄埃涅阿斯历经千辛万苦来到意大利、奠定罗马基业的史诗，共12卷，是拉丁文学最高成就。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/228",
+              "public_domain": true
+            },
+            {
+              "title_zh": "牧歌集",
+              "title_en": "Eclogues",
+              "year": -37,
+              "genre_zh": "牧歌",
+              "description_zh": "10首以牧人为主角的田园诗歌，开创了欧洲田园诗传统，第四首被后人解读为预言基督降临。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/231",
+              "public_domain": true
+            },
+            {
+              "title_zh": "农事诗",
+              "title_en": "Georgics",
+              "year": -29,
+              "genre_zh": "教诲诗",
+              "description_zh": "以农耕、园艺、畜牧、养蜂为题材的教诲诗，四卷，歌颂意大利农村生活与劳动之美。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/232",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "奥维德",
+          "name_en": "Ovid",
+          "birth_year": -43,
+          "death_year": 17,
+          "nationality_zh": "古罗马",
+          "nationality_en": "Ancient Rome",
+          "style_zh": "哀歌体，叙事诗，机智幽默，神话改编",
+          "bio_zh": "古罗马奥古斯都时代最具才情的诗人，以《变形记》最为著名。因写作《爱的艺术》触怒奥古斯都，被流放至黑海边的托米斯，在那里度过余生。其作品对中世纪及文艺复兴文学影响巨大。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "变形记",
+              "title_en": "Metamorphoses",
+              "year": 8,
+              "genre_zh": "叙事诗",
+              "description_zh": "以变形为主题，汇集250余个希腊罗马神话故事的叙事长诗，共15卷，是西方文学最重要的神话源泉之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/21765",
+              "public_domain": true
+            },
+            {
+              "title_zh": "爱的艺术",
+              "title_en": "Ars Amatoria",
+              "year": 2,
+              "genre_zh": "教诲诗",
+              "description_zh": "以调侃的语气传授恋爱技巧的教诲诗，充满机智与幽默，因内容大胆而触怒奥古斯都皇帝。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8810",
+              "public_domain": true
+            },
+            {
+              "title_zh": "悲歌集",
+              "title_en": "Tristia",
+              "year": 9,
+              "genre_zh": "哀歌",
+              "description_zh": "流放托米斯期间创作的哀歌集，倾诉对罗马与家人的思念，是古代最真挚的流放文学之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8810",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "贺拉斯",
+          "name_en": "Horace",
+          "birth_year": -65,
+          "death_year": -8,
+          "nationality_zh": "古罗马",
+          "nationality_en": "Ancient Rome",
+          "style_zh": "抒情诗，讽刺诗，哲理性，节制与享乐的平衡",
+          "bio_zh": "古罗马奥古斯都时代著名抒情诗人，以《颂歌集》著称。其诗歌追求古希腊抒情诗的典雅与节制，哲学上倾向伊壁鸠鲁主义，提倡享受当下（Carpe diem）。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "颂歌集",
+              "title_en": "Odes",
+              "year": -23,
+              "genre_zh": "抒情诗",
+              "description_zh": "四卷抒情诗集，模仿古希腊萨福、品达诸人，内容涵盖爱情、友谊、酒宴与爱国情感，是拉丁抒情诗的巅峰。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/20843",
+              "public_domain": true
+            },
+            {
+              "title_zh": "诗艺",
+              "title_en": "Ars Poetica",
+              "year": -19,
+              "genre_zh": "文论",
+              "description_zh": "以书信体写成的诗学论著，阐述文学创作原则，影响欧洲古典主义文学理论长达千年。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/20843",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "蚁垤（蚁蛭）",
+          "name_en": "Valmiki",
+          "birth_year": -500,
+          "death_year": -400,
+          "nationality_zh": "古印度",
+          "nationality_en": "Ancient India",
+          "style_zh": "梵文史诗，颂歌体诗行，神话叙事",
+          "bio_zh": "古印度诗人，被誉为梵文诗歌之父（Adikavi），《罗摩衍那》的传统作者。传说他原为强盗，后经圣人点化成为诗人。《罗摩衍那》是印度文化与宗教的核心文本之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "罗摩衍那",
+              "title_en": "Ramayana",
+              "year": -400,
+              "genre_zh": "史诗",
+              "description_zh": "叙述阿逾陀王子罗摩救妻的史诗，共7卷24000颂，是印度两大史诗之一，对东南亚文化影响深远。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/24869",
+              "public_domain": true
+            },
+            {
+              "title_zh": "罗摩衍那（阿约提亚篇）",
+              "title_en": "Ramayana - Ayodhya Kanda",
+              "year": -400,
+              "genre_zh": "史诗",
+              "description_zh": "《罗摩衍那》七篇中的第二篇，叙述阿约提亚王国的宫廷政治、罗摩流放及其弟跋罗多的忠诚，展示了印度古代的帝王伦理与兄弟情义，是全诗在道德层面最为丰富的部分。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/24869",
+              "public_domain": true
+            },
+            {
+              "title_zh": "罗摩衍那（战争篇）",
+              "title_en": "Ramayana - Yuddha Kanda",
+              "year": -400,
+              "genre_zh": "史诗",
+              "description_zh": "《罗摩衍那》第六篇，叙述罗摩与猴神哈努曼联盟攻克楞伽城、罗刹王罗波那之死以及悉多贞洁考验，是全诗高潮所在，也是印度神话中最广为流传的战争叙事。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/24869",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "迦梨陀娑",
+          "name_en": "Kalidasa",
+          "birth_year": 375,
+          "death_year": 415,
+          "nationality_zh": "古印度笈多王朝",
+          "nationality_en": "Gupta Empire, Ancient India",
+          "style_zh": "梵文诗剧，抒情诗，自然描写精妙",
+          "bio_zh": "古印度笈多王朝最伟大的梵文诗人与剧作家，被誉为印度的莎士比亚。以诗剧《沙恭达罗》和长诗《云使》最为著名，其作品以自然意象丰富、情感细腻著称。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "沙恭达罗",
+              "title_en": "Shakuntala",
+              "year": 400,
+              "genre_zh": "梵文诗剧",
+              "description_zh": "描述国王豆扇陀与林中女子沙恭达罗相爱、分离与重逢的爱情故事，是印度古典戏剧的代表作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7785",
+              "public_domain": true
+            },
+            {
+              "title_zh": "云使",
+              "title_en": "Meghaduta",
+              "year": 405,
+              "genre_zh": "抒情长诗",
+              "description_zh": "被放逐的夜叉托云为使者给心爱的妻子捎去思念，是印度文学中最优美的抒情诗之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7786",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "屈原",
+          "name_en": "Qu Yuan",
+          "birth_year": -340,
+          "death_year": -278,
+          "nationality_zh": "中国战国楚国",
+          "nationality_en": "Chu State, Warring States Period China",
+          "style_zh": "楚辞，浪漫主义，爱国情怀，象征意象丰富",
+          "bio_zh": "中国历史上第一位有姓名可考的伟大诗人，楚国贵族，政治家。因忠谏不被采纳，遭奸臣排挤流放，最终投汨罗江自尽。《离骚》是中国文学史上最伟大的爱国主义诗篇。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "离骚",
+              "title_en": "Li Sao (Encountering Sorrow)",
+              "year": -278,
+              "genre_zh": "楚辞",
+              "description_zh": "中国文学史上最长的抒情诗，以香草美人为象征，抒发诗人对楚国的深沉爱国情感与遭受排挤的愤懑。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E9%9B%A2%E9%A8%B7",
+              "public_domain": true
+            },
+            {
+              "title_zh": "九歌",
+              "title_en": "Nine Songs",
+              "year": -300,
+              "genre_zh": "楚辞",
+              "description_zh": "以楚地民间祭祀歌谣为基础创作的组诗，共11篇，描写神灵与祭祀，充满神秘浪漫色彩。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E4%B9%9D%E6%AD%8C",
+              "public_domain": true
+            },
+            {
+              "title_zh": "天问",
+              "title_en": "Tianwen (Heavenly Questions)",
+              "year": -290,
+              "genre_zh": "楚辞",
+              "description_zh": "以172个问句组成的长诗，对天地自然、历史神话提出一系列追问，是中国最早的哲学诗歌之一。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E5%A4%A9%E5%95%8F",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "司马迁",
+          "name_en": "Sima Qian",
+          "birth_year": -145,
+          "death_year": -86,
+          "nationality_zh": "中国西汉",
+          "nationality_en": "Western Han Dynasty, China",
+          "style_zh": "历史散文，纪传体，叙事生动，人物性格鲜明",
+          "bio_zh": "中国最伟大的历史学家，被誉为史圣。他为替李陵辩护遭受宫刑，却忍辱负重完成《史记》。《史记》开创纪传体史书体例，对中国文学与史学影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "史记",
+              "title_en": "Records of the Grand Historian",
+              "year": -91,
+              "genre_zh": "纪传体史书",
+              "description_zh": "中国第一部纪传体通史，记载黄帝至汉武帝约3000年历史，共130篇，被鲁迅誉为史家之绝唱，无韵之离骚。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98",
+              "public_domain": true
+            },
+            {
+              "title_zh": "史记·本纪",
+              "title_en": "Records of the Grand Historian - Basic Annals",
+              "year": -91,
+              "genre_zh": "历史传记",
+              "description_zh": "《史记》十二本纪，记述从黄帝到汉武帝历代帝王的生平事迹，是中国正史的开篇，奠定了中国纪传体史书的体例，其中《项羽本纪》以文学性著称，被誉为千古绝唱。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "史记·列传",
+              "title_en": "Records of the Grand Historian - Biographies",
+              "year": -91,
+              "genre_zh": "历史传记",
+              "description_zh": "《史记》七十列传，为历代将相、刺客、游侠、商贾等各阶层人物立传，开创了以人物为中心的历史叙事模式，《刺客列传》《货殖列传》皆是中国散文的经典名篇。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medieval",
+      "name_zh": "中世纪文学",
+      "name_en": "Medieval Literature",
+      "period": "公元476年 - 1400年",
+      "start_year": 476,
+      "end_year": 1400,
+      "description_zh": "中世纪文学横跨近千年，融合基督教神学、骑士精神、民间传说和东方智慧。欧洲出现了神曲、坎特伯雷故事等里程碑式作品；阿拉伯文学在伊斯兰黄金时代繁荣；日本宫廷文学兴盛；波斯出现了灿烂的抒情诗传统；中国唐宋两代诗词达到顶峰。",
+      "color": "#7B68AA",
+      "regions": [
+        "欧洲",
+        "阿拉伯",
+        "日本",
+        "波斯",
+        "中国"
+      ],
+      "movements": [
+        {
+          "name_zh": "骑士文学",
+          "name_en": "Chivalric Literature",
+          "description_zh": "以骑士精神、骑士爱情和武功冒险为主题的诗歌与散文，在12-14世纪欧洲广泛流行。"
+        },
+        {
+          "name_zh": "唐诗宋词",
+          "name_en": "Tang Poetry and Song Ci",
+          "description_zh": "中国文学黄金时代，唐代诗歌以李白、杜甫为代表达到顶峰；宋词以苏轼、李清照为代表开创新的文学样式。"
+        },
+        {
+          "name_zh": "苏菲诗歌",
+          "name_en": "Sufi Poetry",
+          "description_zh": "波斯伊斯兰神秘主义诗歌，以爱与合一为主题，鲁米、哈菲兹等人将其推向艺术高峰。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "但丁·阿利吉耶里",
+          "name_en": "Dante Alighieri",
+          "birth_year": 1265,
+          "death_year": 1321,
+          "nationality_zh": "意大利",
+          "nationality_en": "Italy",
+          "style_zh": "三行连韵诗，神学与诗学的完美结合，托斯卡纳方言写作",
+          "bio_zh": "意大利最伟大的诗人，《神曲》的作者。被流放出佛罗伦萨后，创作了这部以梦游三界为主题的史诗巨著，奠定了意大利文学语言的基础，深刻影响西方文学传统。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "神曲",
+              "title_en": "Divine Comedy",
+              "year": 1320,
+              "genre_zh": "史诗",
+              "description_zh": "分为《地狱》《炼狱》《天堂》三部的史诗巨著，叙述作者在维吉尔和贝雅特丽切引领下游历三界的旅程，是中世纪文学的顶峰。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8800",
+              "public_domain": true
+            },
+            {
+              "title_zh": "新生",
+              "title_en": "La Vita Nuova",
+              "year": 1294,
+              "genre_zh": "诗集与散文",
+              "description_zh": "但丁献给贝雅特丽切的早期诗集，以散文串联31首十四行诗与其他诗歌，是意大利文学中最纯美的爱情文学之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/6519",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "乔叟",
+          "name_en": "Geoffrey Chaucer",
+          "birth_year": 1343,
+          "death_year": 1400,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "中古英语，五音步双行体，幽默与讽刺，社会全景描写",
+          "bio_zh": "英国文学之父，中世纪英语文学最重要的代表人物。他的《坎特伯雷故事集》以朝圣者讲故事的框架结构，生动描绘了中世纪英国社会各阶层的众生相，开创了英语叙事文学的传统。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "坎特伯雷故事集",
+              "title_en": "The Canterbury Tales",
+              "year": 1400,
+              "genre_zh": "诗体故事集",
+              "description_zh": "以前往坎特伯雷朝圣的旅人相互讲故事为框架，汇集24个故事，涵盖社会各阶层，是中古英语文学的最高成就。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2383",
+              "public_domain": true
+            },
+            {
+              "title_zh": "特洛伊罗斯与克瑞西达",
+              "title_en": "Troilus and Criseyde",
+              "year": 1385,
+              "genre_zh": "叙事诗",
+              "description_zh": "以特洛伊战争为背景的爱情长诗，叙述特洛伊罗斯与克瑞西达的爱情悲剧，被认为是英国文学最早的心理小说之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/257",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "薄伽丘",
+          "name_en": "Giovanni Boccaccio",
+          "birth_year": 1313,
+          "death_year": 1375,
+          "nationality_zh": "意大利",
+          "nationality_en": "Italy",
+          "style_zh": "散文叙事，框架结构，人文主义，世俗写实",
+          "bio_zh": "意大利文艺复兴的先驱，人文主义文学家。《十日谈》以黑死病期间十位青年男女讲故事为框架，描绘世俗生活的百态，是意大利散文的典范，也是欧洲短篇小说的奠基之作。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "十日谈",
+              "title_en": "Decameron",
+              "year": 1353,
+              "genre_zh": "短篇小说集",
+              "description_zh": "100个故事组成的散文集，以黑死病（1348年）为背景，展现中世纪意大利社会风貌，开创了欧洲近代短篇小说传统。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/23700",
+              "public_domain": true
+            },
+            {
+              "title_zh": "菲洛科洛",
+              "title_en": "Filocolo",
+              "year": 1339,
+              "genre_zh": "散文传奇",
+              "description_zh": "薄伽丘最早的散文长篇作品，叙述弗洛里奥与比扬科菲奥雷的爱情故事，是意大利最早的长篇散文小说之一。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "紫式部",
+          "name_en": "Murasaki Shikibu",
+          "birth_year": 973,
+          "death_year": 1025,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "物语，宫廷文学，心理描写细腻，季节与情感交融",
+          "bio_zh": "日本平安时代宫廷女作家，《源氏物语》的作者。她是世界上最早的长篇小说作家之一，作品以细腻的心理描写和对宫廷生活的精准描绘闻名于世。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "源氏物语",
+              "title_en": "The Tale of Genji",
+              "year": 1010,
+              "genre_zh": "物语（小说）",
+              "description_zh": "世界上最早的长篇小说之一，描述光源氏及其后裔的宫廷生活与爱情故事，共54帖，是日本文学的至高经典。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/53537",
+              "public_domain": true
+            },
+            {
+              "title_zh": "紫式部日记",
+              "title_en": "The Diary of Lady Murasaki",
+              "year": 1010,
+              "genre_zh": "日记文学",
+              "description_zh": "记载1008-1010年间宫廷生活的日记，为研究平安时代宫廷文化提供了珍贵的第一手资料。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "清少纳言",
+          "name_en": "Sei Shonagon",
+          "birth_year": 966,
+          "death_year": 1025,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "随笔，列举体，机智风趣，感觉敏锐",
+          "bio_zh": "日本平安时代宫廷女作家，与紫式部同时代，是中宫定子的女官。《枕草子》是日本文学史上最早的随笔文学，以灵动的笔触记录宫廷生活与自然观察。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "枕草子",
+              "title_en": "The Pillow Book",
+              "year": 1002,
+              "genre_zh": "随笔",
+              "description_zh": "日本最早的随笔文学，收录300余段对宫廷生活、自然景物与人情世故的随感，开创了日本散文随笔的传统。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/42834",
+              "public_domain": true
+            },
+            {
+              "title_zh": "枕草子（宫廷见闻篇）",
+              "title_en": "The Pillow Book - Court Observations",
+              "year": 1000,
+              "genre_zh": "随笔",
+              "description_zh": "《枕草子》中关于宫廷生活的部分，记述一条天皇与中宫定子身边的典故轶事、礼仪服饰与人际关系，是了解平安时代宫廷文化的第一手文献，与《源氏物语》同为平安女流文学双璧。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/56100",
+              "public_domain": true
+            },
+            {
+              "title_zh": "枕草子（事物分类篇）",
+              "title_en": "The Pillow Book - List Sections",
+              "year": 1000,
+              "genre_zh": "随笔",
+              "description_zh": "《枕草子》中独特的事物分类段落，如令人心旷神怡的事物、令人惊恐的事物等，以机智的观察和贵族趣味对日常事物进行品评排列，体现出清少纳言的审美敏感与机智个性。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/56100",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "鲁米",
+          "name_en": "Rumi",
+          "birth_year": 1207,
+          "death_year": 1273,
+          "nationality_zh": "波斯（今阿富汗/伊朗）",
+          "nationality_en": "Persia (modern Afghanistan/Iran)",
+          "style_zh": "波斯语苏菲诗歌，神秘主义，爱与合一，双行体诗",
+          "bio_zh": "中世纪最伟大的波斯诗人和伊斯兰神秘主义大师，苏菲派马拉维教团的创始人。其诗歌以爱、灵魂的归宿和神人合一为主题，至今仍是全球最广泛阅读的诗人之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "玛斯纳维",
+              "title_en": "Masnavi",
+              "year": 1258,
+              "genre_zh": "苏菲长诗",
+              "description_zh": "六卷苏菲神秘主义长诗，约25000联，被誉为波斯语的《古兰经》，通过故事与寓言阐释灵魂回归神的旅程。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/38527",
+              "public_domain": true
+            },
+            {
+              "title_zh": "太阳诗集",
+              "title_en": "Divan-e Shams-e Tabrizi",
+              "year": 1248,
+              "genre_zh": "抒情诗集",
+              "description_zh": "献给精神导师沙姆斯的抒情诗集，收录约3万余联抒情诗，以神秘主义的爱与狂喜为主题。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "哈菲兹",
+          "name_en": "Hafiz",
+          "birth_year": 1315,
+          "death_year": 1390,
+          "nationality_zh": "波斯（伊朗设拉子）",
+          "nationality_en": "Persia (Shiraz, Iran)",
+          "style_zh": "波斯语抒情诗（加扎勒），音乐性强，象征与双关丰富",
+          "bio_zh": "波斯最伟大的抒情诗人，被誉为诗人之舌（Lisan ul-Ghaib）。其《诗集》（Divan）融合世俗之爱与神秘主义，以双关和象征著称，歌德《西东诗集》即受其直接影响。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "哈菲兹诗集",
+              "title_en": "Divan of Hafiz",
+              "year": 1368,
+              "genre_zh": "加扎勒抒情诗集",
+              "description_zh": "收录约500首加扎勒体抒情诗，以葡萄酒、玫瑰、夜莺为象征，歌咏爱、美与神秘主义，是波斯文学的桂冠之作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1823",
+              "public_domain": true
+            },
+            {
+              "title_zh": "哈菲兹诗选",
+              "title_en": "Selected Ghazals of Hafiz",
+              "year": 1370,
+              "genre_zh": "抒情诗",
+              "description_zh": "从《哈菲兹诗集》精选的嘎扎勒诗歌，以神秘主义的爱情与葡萄酒意象颂扬神圣之爱与尘世欢乐的统一，歌德《西东诗集》正是受哈菲兹这些诗歌的直接启发而作。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "波斯颂诗集",
+              "title_en": "Odes from the Divan of Hafiz",
+              "year": 1360,
+              "genre_zh": "颂诗",
+              "description_zh": "哈菲兹的赞颂诗选集，以精妙的双关语和苏菲神秘主义隐喻歌颂设拉子的自然美景与神圣恩典，是波斯古典文学语言艺术的最高成就之一，对后世波斯诗歌影响深远。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "李白",
+          "name_en": "Li Bai",
+          "birth_year": 701,
+          "death_year": 762,
+          "nationality_zh": "中国唐代",
+          "nationality_en": "Tang Dynasty, China",
+          "style_zh": "浪漫主义，豪放飘逸，想象奇特，乐府与古风",
+          "bio_zh": "中国最伟大的浪漫主义诗人，被誉为诗仙。他一生放浪不羁，游历四方，留有诗歌约1000首。以《静夜思》《将进酒》等作品享誉千古，诗风豪迈奔放，想象瑰丽。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "将进酒",
+              "title_en": "Bring in the Wine",
+              "year": 752,
+              "genre_zh": "乐府古诗",
+              "description_zh": "以豪迈激昂的语气劝酒，表达对人生短暂的感慨与及时行乐的人生态度，是李白诗歌的代表作。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92",
+              "public_domain": true
+            },
+            {
+              "title_zh": "静夜思",
+              "title_en": "Thoughts on a Quiet Night",
+              "year": 726,
+              "genre_zh": "五言绝句",
+              "description_zh": "举头望明月，低头思故乡——中国最广为人知的思乡诗之一，以简洁的语言道尽游子乡愁。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E9%9D%9C%E5%A4%9C%E6%80%9D",
+              "public_domain": true
+            },
+            {
+              "title_zh": "蜀道难",
+              "title_en": "Hard is the Road to Shu",
+              "year": 740,
+              "genre_zh": "乐府诗",
+              "description_zh": "以蜀道险峻为题，极写山川之险，感叹人生道路的艰难，展示了李白奇特的想象力与磅礴气势。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "杜甫",
+          "name_en": "Du Fu",
+          "birth_year": 712,
+          "death_year": 770,
+          "nationality_zh": "中国唐代",
+          "nationality_en": "Tang Dynasty, China",
+          "style_zh": "现实主义，沉郁顿挫，忧国忧民，律诗精工",
+          "bio_zh": "中国最伟大的现实主义诗人，被誉为诗圣。经历安史之乱，亲历社会动荡与民间疾苦，留有诗歌约1400首。以《春望》《茅屋为秋风所破歌》等诗表达对国家与民众的深切关怀。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "春望",
+              "title_en": "Spring View",
+              "year": 757,
+              "genre_zh": "五言律诗",
+              "description_zh": "安史之乱中被困长安时所作，国破山河在，城春草木深，抒发国家沦陷的悲痛与对家人的思念。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E6%98%A5%E6%9C%9B_(%E6%9D%9C%E7%94%AB)",
+              "public_domain": true
+            },
+            {
+              "title_zh": "茅屋为秋风所破歌",
+              "title_en": "Song of My Thatched Cottage Torn by Autumn Gales",
+              "year": 761,
+              "genre_zh": "古体诗",
+              "description_zh": "描写茅屋被秋风吹破的凄苦处境，发出安得广厦千万间，大庇天下寒士俱欢颜的千古呼声。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E8%8C%85%E5%B1%8B%E7%82%BA%E7%A7%8B%E9%A2%A8%E6%89%80%E7%A0%B4%E6%AD%8C",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "白居易",
+          "name_en": "Bai Juyi",
+          "birth_year": 772,
+          "death_year": 846,
+          "nationality_zh": "中国唐代",
+          "nationality_en": "Tang Dynasty, China",
+          "style_zh": "平易浅近，讽谕诗，叙事诗，关注民间疾苦",
+          "bio_zh": "唐代著名诗人，新乐府运动的倡导者。主张诗歌语言浅近、关注现实，其讽谕诗揭露社会不公。《长恨歌》《琵琶行》是中国叙事诗的两大经典，流传极广。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "长恨歌",
+              "title_en": "Song of Everlasting Regret",
+              "year": 806,
+              "genre_zh": "叙事长诗",
+              "description_zh": "叙述唐玄宗与杨贵妃的爱情悲剧，天长地久有时尽，此恨绵绵无绝期，是中国最著名的爱情叙事诗。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+              "public_domain": true
+            },
+            {
+              "title_zh": "琵琶行",
+              "title_en": "Pipa Song",
+              "year": 816,
+              "genre_zh": "叙事诗",
+              "description_zh": "描写作者谪居浔阳时偶遇沦落天涯的琵琶女，同是天涯沦落人，相逢何必曾相识的千古名句由此而来。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "苏轼",
+          "name_en": "Su Shi (Su Dongpo)",
+          "birth_year": 1037,
+          "death_year": 1101,
+          "nationality_zh": "中国北宋",
+          "nationality_en": "Northern Song Dynasty, China",
+          "style_zh": "豪放派词，散文，书法，豁达旷远，才情横溢",
+          "bio_zh": "北宋最具才华的文学家，诗词书画俱精。屡遭贬谪而保持豁达心态，在黄州写下《赤壁赋》《念奴娇·赤壁怀古》等千古名篇。他是宋词豪放派的代表人物，也是唐宋八大家之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "念奴娇·赤壁怀古",
+              "title_en": "Ode to the Red Cliff",
+              "year": 1082,
+              "genre_zh": "词",
+              "description_zh": "大江东去，浪淘尽，千古风流人物——在赤壁遥想三国往事，感叹时间流逝与英雄历史，是豪放词的代表作。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E5%BF%B5%E5%A5%B4%E5%AC%8C%C2%B7%E8%B5%A4%E5%A3%81%E6%87%B7%E5%8F%A4",
+              "public_domain": true
+            },
+            {
+              "title_zh": "前赤壁赋",
+              "title_en": "The Former Ode on the Red Cliff",
+              "year": 1082,
+              "genre_zh": "散文赋",
+              "description_zh": "贬居黄州时泛舟赤壁所作，以江水与明月为意象，阐发变与不变的哲学思考，是宋代散文的杰作。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E5%89%8D%E8%B5%A4%E5%A3%81%E8%B3%A6",
+              "public_domain": true
+            },
+            {
+              "title_zh": "水调歌头·明月几时有",
+              "title_en": "Water Melody: When will the Moon be Clear?",
+              "year": 1076,
+              "genre_zh": "词",
+              "description_zh": "中秋对月思念弟弟苏辙而作，但愿人长久，千里共婵娟，是中国中秋文化最具代表性的词作。",
+              "gutenberg_url": null,
+              "wikisource_url": "https://zh.wikisource.org/wiki/%E6%B0%B4%E8%AA%BF%E6%AD%8C%E9%A0%AD%C2%B7%E6%98%8E%E6%9C%88%E5%B9%BE%E6%99%82%E6%9C%89",
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "name_zh": "文艺复兴",
+      "name_en": "Renaissance",
+      "period": "1400年 - 1600年",
+      "start_year": 1400,
+      "end_year": 1600,
+      "description_zh": "文艺复兴是欧洲文化的重生运动，以重新发现古希腊罗马文化为契机，在意大利兴起，逐渐席卷整个欧洲。文学上强调人文主义、个人价值与现世生活的意义，产生了莎士比亚、塞万提斯等巨匠。同期，中国明代出现了以章回体小说为代表的古典小说高峰。",
+      "color": "#E8A020",
+      "regions": [
+        "意大利",
+        "英国",
+        "西班牙",
+        "法国",
+        "中国"
+      ],
+      "movements": [
+        {
+          "name_zh": "人文主义",
+          "name_en": "Humanism",
+          "description_zh": "以人为中心，肯定人的价值与尊严，批判中世纪神学权威，追求知识与现世幸福，是文艺复兴的核心思想。"
+        },
+        {
+          "name_zh": "十四行诗",
+          "name_en": "Sonnet Tradition",
+          "description_zh": "14行抒情诗体从意大利彼特拉克传播至欧洲各国，成为文艺复兴时期表达爱情和内心世界的主要诗歌形式。"
+        },
+        {
+          "name_zh": "中国章回小说",
+          "name_en": "Chinese Chapter Novel",
+          "description_zh": "明代兴起的长篇章回体小说，以《三国演义》《水浒传》《西游记》《金瓶梅》为代表，奠定了中国古典小说的体例。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "威廉·莎士比亚",
+          "name_en": "William Shakespeare",
+          "birth_year": 1564,
+          "death_year": 1616,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "无韵诗，十四行诗，悲喜剧，人性探索，语言富有诗意",
+          "bio_zh": "英语文学史上最伟大的作家，英国文艺复兴戏剧的巅峰代表。出生于斯特拉特福，在伦敦环球剧场创作了37部戏剧和154首十四行诗。他对英语语言与世界文学的影响无与伦比。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "哈姆雷特",
+              "title_en": "Hamlet",
+              "year": 1601,
+              "genre_zh": "悲剧",
+              "description_zh": "丹麦王子哈姆雷特为父复仇的故事，探讨生与死、行动与犹豫的永恒主题，是世界戏剧史上最伟大的悲剧之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1524",
+              "public_domain": true
+            },
+            {
+              "title_zh": "罗密欧与朱丽叶",
+              "title_en": "Romeo and Juliet",
+              "year": 1597,
+              "genre_zh": "悲剧",
+              "description_zh": "两个世仇家族中年轻人的爱情悲剧，是世界上最著名的爱情故事，奠定了浪漫悲剧的典范。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1513",
+              "public_domain": true
+            },
+            {
+              "title_zh": "麦克白",
+              "title_en": "Macbeth",
+              "year": 1606,
+              "genre_zh": "悲剧",
+              "description_zh": "苏格兰将军麦克白在野心与魔女预言驱使下弑君篡位，最终走向毁灭，深刻探讨权力与良知的冲突。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1533",
+              "public_domain": true
+            },
+            {
+              "title_zh": "仲夏夜之梦",
+              "title_en": "A Midsummer Night's Dream",
+              "year": 1595,
+              "genre_zh": "喜剧",
+              "description_zh": "以魔法森林为舞台，交织四对恋人的爱情迷局与精灵王国的奇幻故事，是莎士比亚最迷人的喜剧。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1514",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "米格尔·德·塞万提斯",
+          "name_en": "Miguel de Cervantes",
+          "birth_year": 1547,
+          "death_year": 1616,
+          "nationality_zh": "西班牙",
+          "nationality_en": "Spain",
+          "style_zh": "讽刺小说，现实与幻想并置，复杂叙事结构，人文主义",
+          "bio_zh": "西班牙最伟大的作家，《堂吉诃德》的作者。曾参加勒班陀海战，后被摩尔人俘虏五年，经历丰富坎坷。《堂吉诃德》被誉为西方第一部现代小说，对欧洲文学影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "堂吉诃德",
+              "title_en": "Don Quixote",
+              "year": 1605,
+              "genre_zh": "小说",
+              "description_zh": "一位沉迷骑士小说的乡绅与其仆从桑丘潘沙游历西班牙的故事，融合现实与理想，讽刺骑士传奇，被誉为第一部现代小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/996",
+              "public_domain": true
+            },
+            {
+              "title_zh": "模范故事集",
+              "title_en": "Novelas Ejemplares",
+              "year": 1613,
+              "genre_zh": "短篇小说集",
+              "description_zh": "12篇短篇小说集，以道德寓意见长，展示了塞万提斯在小说形式上的多样探索。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/17208",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "弗朗切斯科·彼特拉克",
+          "name_en": "Francesco Petrarch",
+          "birth_year": 1304,
+          "death_year": 1374,
+          "nationality_zh": "意大利",
+          "nationality_en": "Italy",
+          "style_zh": "十四行诗，人文主义，爱情抒情，古典复兴",
+          "bio_zh": "意大利诗人和学者，被誉为文艺复兴之父和人文主义之父。对罗兰的爱慕激发了他最重要的诗歌创作。他开创的彼特拉克式十四行诗影响了整个欧洲的诗歌传统。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "歌集",
+              "title_en": "Canzoniere",
+              "year": 1374,
+              "genre_zh": "十四行诗集",
+              "description_zh": "366首诗歌（主要是十四行诗）组成的诗集，多为献给劳拉的爱情诗，奠定了欧洲近代抒情诗的模式。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/18761",
+              "public_domain": true
+            },
+            {
+              "title_zh": "非洲",
+              "title_en": "Africa",
+              "year": 1341,
+              "genre_zh": "史诗",
+              "description_zh": "以拉丁文写成的历史史诗，描述罗马大西庇阿征服迦太基的故事，是彼特拉克在世时最看重的作品。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "尼科洛·马基雅维利",
+          "name_en": "Niccolò Machiavelli",
+          "birth_year": 1469,
+          "death_year": 1527,
+          "nationality_zh": "意大利（佛罗伦萨）",
+          "nationality_en": "Italy (Florence)",
+          "style_zh": "政治散文，现实主义，简洁犀利，突破道德说教",
+          "bio_zh": "文艺复兴时期意大利政治思想家和历史学家，曾任佛罗伦萨共和国官员。《君主论》以冷静的现实主义分析政治权力运作，开创了西方近代政治学的基础。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "君主论",
+              "title_en": "The Prince",
+              "year": 1532,
+              "genre_zh": "政治论著",
+              "description_zh": "分析君主如何获取和维持权力的政治论著，以现实主义颠覆传统道德政治观，是西方政治学的奠基之作之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1232",
+              "public_domain": true
+            },
+            {
+              "title_zh": "论李维",
+              "title_en": "Discourses on Livy",
+              "year": 1531,
+              "genre_zh": "政治论著",
+              "description_zh": "对罗马史家李维《罗马史》前十卷的政治评论，系统阐述马基雅维利的共和主义政治思想。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/10827",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "蒙田",
+          "name_en": "Michel de Montaigne",
+          "birth_year": 1533,
+          "death_year": 1592,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "随笔，自我探索，怀疑主义，生动自然的法语散文",
+          "bio_zh": "法国文艺复兴时期最重要的散文家，随笔这一文学体裁的创始人。其《随笔集》以探索自我为核心，以流畅自然的语言探讨生死、习俗、教育等广泛主题，对欧洲思想史影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "随笔集",
+              "title_en": "Essays",
+              "year": 1580,
+              "genre_zh": "随笔",
+              "description_zh": "三卷随笔，共107篇，以我为中心探讨各种人生主题，创立了随笔这一文学体裁，是法国散文文学的里程碑。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3600",
+              "public_domain": true
+            },
+            {
+              "title_zh": "随笔集（第二卷）",
+              "title_en": "Essays - Book II",
+              "year": 1580,
+              "genre_zh": "随笔",
+              "description_zh": "蒙田《随笔集》第二卷，包含《论残忍》《论饮酒》等重要篇章，进一步深化了自我探索的主题，展示作者对人性、道德与宽容的成熟思考，确立了蒙田人文主义与怀疑论的哲学立场。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3600",
+              "public_domain": true
+            },
+            {
+              "title_zh": "随笔集（第三卷）",
+              "title_en": "Essays - Book III",
+              "year": 1588,
+              "genre_zh": "随笔",
+              "description_zh": "蒙田《随笔集》第三卷，以《论经验》《论虚荣》为代表，达到其自我审视的最高境界。晚年的蒙田以接受生命的有限与不完美为核心，开创了欧洲近代散文的哲学深度。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3600",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "弗朗索瓦·拉伯雷",
+          "name_en": "François Rabelais",
+          "birth_year": 1494,
+          "death_year": 1553,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "讽刺小说，狂欢化写作，博学幽默，夸张奇幻",
+          "bio_zh": "法国文艺复兴时期最重要的人文主义作家。以《巨人传》著名，以幽默夸张的笔触批判宗教权威和经院哲学，颂扬人文主义精神和自由意志，巴赫金以此为例提出狂欢化文学理论。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "巨人传",
+              "title_en": "Gargantua and Pantagruel",
+              "year": 1532,
+              "genre_zh": "讽刺小说",
+              "description_zh": "描述巨人高康大和庞大固埃父子的奇幻冒险，充满博学的讽刺与狂欢式幽默，是法国文艺复兴的代表性文学作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1200",
+              "public_domain": true
+            },
+            {
+              "title_zh": "庞大固埃",
+              "title_en": "Pantagruel",
+              "year": 1532,
+              "genre_zh": "讽刺小说",
+              "description_zh": "高康大之子庞大固埃的成长故事，延续父亲传奇，以狂欢化叙事批判神学院经院教育，宣扬文艺复兴的人文主义精神与自由探索的理想，是拉伯雷创作巨人系列的首部尝试。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1200",
+              "public_domain": true
+            },
+            {
+              "title_zh": "第三书",
+              "title_en": "The Third Book",
+              "year": 1546,
+              "genre_zh": "讽刺小说",
+              "description_zh": "《高康大与庞大固埃》五卷中的第三卷，以帕纽吉是否应当结婚的问题为主线，通过各类预言家和智者的荒唐回答，嘲讽占卜、法律和经院哲学，是拉伯雷哲学思考最为深刻的一卷。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1200",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "吴承恩",
+          "name_en": "Wu Cheng'en",
+          "birth_year": 1500,
+          "death_year": 1582,
+          "nationality_zh": "中国明代",
+          "nationality_en": "Ming Dynasty, China",
+          "style_zh": "章回体神魔小说，浪漫想象，讽刺与佛道思想融合",
+          "bio_zh": "中国明代小说家，《西游记》的作者。一生仕途不顺，晚年创作了这部融合神话、民间传说与宗教思想的奇幻巨著，成为中国四大古典名著之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "西游记",
+              "title_en": "Journey to the West",
+              "year": 1592,
+              "genre_zh": "章回体神魔小说",
+              "description_zh": "唐僧师徒四人历经九九八十一难取经西天的奇幻故事，融合佛道思想与民间神话，是中国古典小说的巅峰之作，对东亚文化影响极为深远。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "西游记（天宫大闹篇）",
+              "title_en": "Journey to the West - Great Sage Equal to Heaven",
+              "year": 1592,
+              "genre_zh": "神魔小说",
+              "description_zh": "《西游记》前七回，孙悟空从石头中诞生、拜师学艺、大闹龙宫和地府、被封齐天大圣、大闹天宫直至被如来佛祖压于五行山下，是全书最具神话张力和反叛精神的部分。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/23962",
+              "public_domain": true
+            },
+            {
+              "title_zh": "西游记（取经路途篇）",
+              "title_en": "Journey to the West - Pilgrimage",
+              "year": 1592,
+              "genre_zh": "神魔小说",
+              "description_zh": "《西游记》唐僧西行取经的八十一难历程，从女儿国到火焰山，从白骨精到六耳猕猴，以重复而变奏的结构呈现师徒四人性格的不断磨砺，是中国古代小说最具创造性的冒险叙事。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/23962",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "罗贯中",
+          "name_en": "Luo Guanzhong",
+          "birth_year": 1330,
+          "death_year": 1400,
+          "nationality_zh": "中国元末明初",
+          "nationality_en": "Late Yuan to Early Ming Dynasty, China",
+          "style_zh": "章回体历史小说，叙事宏大，人物塑造鲜明",
+          "bio_zh": "中国元末明初小说家，章回体历史小说的奠基人。以《三国演义》名传千古，将三国历史与民间传说融合，塑造了诸葛亮、关羽、曹操等家喻户晓的历史人物形象。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "三国演义",
+              "title_en": "Romance of the Three Kingdoms",
+              "year": 1522,
+              "genre_zh": "章回体历史小说",
+              "description_zh": "以东汉末年至三国归晋的历史为背景的长篇小说，共120回，是中国历史小说的奠基作，也是四大名著之一。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "三国演义（赤壁之战）",
+              "title_en": "Romance of the Three Kingdoms - Battle of Red Cliff",
+              "year": 1400,
+              "genre_zh": "历史演义",
+              "description_zh": "《三国演义》中最重要的战役叙述，刘备联孙权以弱胜强，周瑜与诸葛亮运筹帷幄，以火攻大破曹操水军，奠定三国鼎立格局，是中国古典文学中军事智谋叙写的最高成就。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "三国演义（诸葛亮传奇）",
+              "title_en": "Romance of the Three Kingdoms - Zhuge Liang Chapters",
+              "year": 1400,
+              "genre_zh": "历史演义",
+              "description_zh": "《三国演义》中以诸葛亮为核心的章节，从三顾茅庐、联吴抗曹到六出祁山，塑造了中国文化中最完美的智慧与忠诚形象，诸葛亮成为中国历史上最受崇敬的政治智慧化身。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "施耐庵",
+          "name_en": "Shi Nai'an",
+          "birth_year": 1296,
+          "death_year": 1372,
+          "nationality_zh": "中国元末明初",
+          "nationality_en": "Late Yuan to Early Ming Dynasty, China",
+          "style_zh": "章回体英雄传奇，人物众多，语言生动质朴",
+          "bio_zh": "中国元末明初小说家，《水浒传》的作者（或与罗贯中合著）。《水浒传》以北宋末年宋江起义为原型，塑造了108位梁山好汉的群像，是中国英雄传奇小说的奠基之作。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "水浒传",
+              "title_en": "Water Margin (Outlaws of the Marsh)",
+              "year": 1589,
+              "genre_zh": "章回体英雄传奇",
+              "description_zh": "以北宋末年108位草莽英雄聚义梁山为主线，描写官逼民反的故事，是中国四大古典名著之一，奠定了侠义小说的传统。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "水浒传（武松传奇）",
+              "title_en": "Water Margin - Wu Song's Tales",
+              "year": 1400,
+              "genre_zh": "英雄传奇",
+              "description_zh": "《水浒传》中最完整的个人英雄传奇，武松景阳冈打虎、斗杀西门庆、醉打蒋门神等故事，展示了施耐庵在刻画英雄人物性格与动作描写上的卓越才能，是全书最广为人知的篇章。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "水浒传（宋江传奇）",
+              "title_en": "Water Margin - Song Jiang's Tales",
+              "year": 1400,
+              "genre_zh": "英雄传奇",
+              "description_zh": "宋江从郓城小吏到梁山之主、接受招安的命运线索，是《水浒传》的核心叙事主轴，深刻探讨忠义与反叛的矛盾，是全书最具思想深度的部分，也引发后世最多争议与讨论。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enlightenment",
+      "name_zh": "启蒙时代/古典主义",
+      "name_en": "Enlightenment & Classicism",
+      "period": "1600年 - 1800年",
+      "start_year": 1600,
+      "end_year": 1800,
+      "description_zh": "启蒙时代以理性主义为核心，对宗教权威与专制政治提出批判。法国涌现出莫里哀的古典主义戏剧、伏尔泰与卢梭的哲学文学；英国有弥尔顿的宗教史诗与笛福的早期小说；德国歌德和席勒代表了古典主义的最高成就；中国则以曹雪芹的《红楼梦》和蒲松龄的《聊斋志异》达到文学高峰。",
+      "color": "#4A90D9",
+      "regions": [
+        "法国",
+        "英国",
+        "德国",
+        "中国",
+        "日本"
+      ],
+      "movements": [
+        {
+          "name_zh": "古典主义",
+          "name_en": "Classicism",
+          "description_zh": "崇尚理性、秩序与古典规范，以法国17世纪戏剧为代表，强调三一律原则和道德教化功能。"
+        },
+        {
+          "name_zh": "启蒙运动文学",
+          "name_en": "Enlightenment Literature",
+          "description_zh": "以理性主义批判宗教蒙昧和专制统治，通过小说、哲学对话和讽刺文学传播自由、平等、理性的思想。"
+        },
+        {
+          "name_zh": "早期现实主义小说",
+          "name_en": "Early Realist Novel",
+          "description_zh": "英国18世纪兴起的散文小说，以现实社会生活为题材，注重人物心理与社会批判，是近代小说的奠基形式。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "莫里哀",
+          "name_en": "Molière",
+          "birth_year": 1622,
+          "death_year": 1673,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "古典主义喜剧，讽刺社会虚伪，语言机智犀利",
+          "bio_zh": "法国最伟大的喜剧作家，法国古典主义戏剧的核心人物。在路易十四宫廷的支持下创作了大量讽刺贵族、宗教虚伪者和守财奴的喜剧，深刻揭露社会弊病，对欧洲喜剧传统影响至深。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "伪君子",
+              "title_en": "Tartuffe",
+              "year": 1664,
+              "genre_zh": "喜剧",
+              "description_zh": "描写宗教骗子塔图弗假借虔诚欺骗善良家主的故事，是对宗教虚伪的辛辣讽刺，曾被教会禁演。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2027",
+              "public_domain": true
+            },
+            {
+              "title_zh": "吝啬鬼",
+              "title_en": "The Miser",
+              "year": 1668,
+              "genre_zh": "喜剧",
+              "description_zh": "以守财奴阿尔巴贡为主角，讽刺金钱对人性的扭曲，人物形象之鲜明已成文学典型。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5510",
+              "public_domain": true
+            },
+            {
+              "title_zh": "愤世嫉俗者",
+              "title_en": "The Misanthrope",
+              "year": 1666,
+              "genre_zh": "喜剧",
+              "description_zh": "描写一个对社会虚伪深恶痛绝却又陷入爱情的人的故事，是莫里哀最具思想深度的喜剧之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2662",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "伏尔泰",
+          "name_en": "Voltaire",
+          "birth_year": 1694,
+          "death_year": 1778,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "哲学讽刺小说，书信体，机智辛辣，批判宗教与专制",
+          "bio_zh": "法国启蒙运动的领军人物，思想家、文学家。以机智的讽刺笔法批判宗教不宽容和封建专制，《老实人》是其代表性哲学讽刺小说，对欧洲思想解放运动产生了深远影响。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "老实人",
+              "title_en": "Candide",
+              "year": 1759,
+              "genre_zh": "哲学讽刺小说",
+              "description_zh": "以天真主人公老实人颠沛流离的冒险经历，讽刺莱布尼茨的乐观主义哲学，是启蒙时代最著名的讽刺小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/19942",
+              "public_domain": true
+            },
+            {
+              "title_zh": "哲学词典",
+              "title_en": "Philosophical Dictionary",
+              "year": 1764,
+              "genre_zh": "哲学随笔",
+              "description_zh": "以词典条目形式对宗教、政治、道德等议题进行启蒙批判的哲学著作，是伏尔泰思想的集中体现。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/18569",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "让-雅克·卢梭",
+          "name_en": "Jean-Jacques Rousseau",
+          "birth_year": 1712,
+          "death_year": 1778,
+          "nationality_zh": "法国/瑞士",
+          "nationality_en": "France/Switzerland",
+          "style_zh": "抒情散文，自传，政治哲学，感性主义",
+          "bio_zh": "法国启蒙思想家，其关于自然状态、社会契约和教育的思想深刻影响了法国大革命和近代政治哲学。《忏悔录》开创了近代自传文学的传统，其情感表达方式预示了浪漫主义文学的兴起。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "社会契约论",
+              "title_en": "The Social Contract",
+              "year": 1762,
+              "genre_zh": "政治哲学",
+              "description_zh": "提出人民主权与社会契约理论，对法国大革命和近代民主政治思想产生决定性影响的政治哲学著作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/46333",
+              "public_domain": true
+            },
+            {
+              "title_zh": "忏悔录",
+              "title_en": "Confessions",
+              "year": 1782,
+              "genre_zh": "自传",
+              "description_zh": "坦诚揭露自己一生经历与内心世界的自传，是欧洲文学中现代自传的开山之作，对浪漫主义运动影响深远。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3913",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "约翰·弥尔顿",
+          "name_en": "John Milton",
+          "birth_year": 1608,
+          "death_year": 1674,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "无韵体史诗，清教主义，崇高风格，宗教与政治主题",
+          "bio_zh": "英国最伟大的史诗诗人，清教革命时期的重要人物。晚年双目失明，口授创作了《失乐园》，将圣经题材与古典史诗传统相融合，成为英语文学中最雄浑的史诗之作。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "失乐园",
+              "title_en": "Paradise Lost",
+              "year": 1667,
+              "genre_zh": "史诗",
+              "description_zh": "以撒旦的堕落和人类失去伊甸园为主题的史诗，共12卷，是英语文学中最重要的史诗，深刻探讨自由意志与罪恶的本质。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/26",
+              "public_domain": true
+            },
+            {
+              "title_zh": "复乐园",
+              "title_en": "Paradise Regained",
+              "year": 1671,
+              "genre_zh": "史诗",
+              "description_zh": "《失乐园》的续篇，以基督在旷野中受魔鬼试探为主题，展现了理性战胜诱惑的胜利。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/58",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "丹尼尔·笛福",
+          "name_en": "Daniel Defoe",
+          "birth_year": 1660,
+          "death_year": 1731,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "写实小说，第一人称叙事，模拟纪实风格，个人奋斗主题",
+          "bio_zh": "英国早期小说的开创者之一。《鲁滨逊漂流记》以真实感十足的叙事描绘一个人独立生存于荒岛的故事，开创了写实小说传统，被誉为英国第一部现代小说。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "鲁滨逊漂流记",
+              "title_en": "Robinson Crusoe",
+              "year": 1719,
+              "genre_zh": "小说",
+              "description_zh": "英国水手鲁滨逊在荒岛独自生存28年的故事，以真实感的叙事探索个人的意志与智慧，是英国第一部现代小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/521",
+              "public_domain": true
+            },
+            {
+              "title_zh": "摩尔·弗兰德斯",
+              "title_en": "Moll Flanders",
+              "year": 1722,
+              "genre_zh": "小说",
+              "description_zh": "以第一人称叙述一位女子在殖民地英国历尽坎坷的一生，是早期现实主义小说的重要代表作之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/370",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "乔纳森·斯威夫特",
+          "name_en": "Jonathan Swift",
+          "birth_year": 1667,
+          "death_year": 1745,
+          "nationality_zh": "爱尔兰/英国",
+          "nationality_en": "Ireland/England",
+          "style_zh": "讽刺小说，政治讽喻，黑色幽默，反乌托邦",
+          "bio_zh": "英语文学史上最伟大的讽刺作家之一。《格列佛游记》以奇幻旅行包装深刻的政治与社会讽刺，《一个小小的建议》以反讽手法揭示英国对爱尔兰的残酷统治。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "格列佛游记",
+              "title_en": "Gulliver's Travels",
+              "year": 1726,
+              "genre_zh": "讽刺小说",
+              "description_zh": "外科医生格列佛游历小人国、巨人国、飞岛国和慧骃国的奇幻旅程，以荒诞的想象包装对政治腐败和人类本性的深刻讽刺。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/829",
+              "public_domain": true
+            },
+            {
+              "title_zh": "一个小小的建议",
+              "title_en": "A Modest Proposal",
+              "year": 1729,
+              "genre_zh": "政治讽刺文",
+              "description_zh": "以正经语气建议将爱尔兰穷人的孩子烹食以解决贫困问题，是英语文学史上最著名的反讽文章之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1080",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "亨利·菲尔丁",
+          "name_en": "Henry Fielding",
+          "birth_year": 1707,
+          "death_year": 1754,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "散文小说，全知叙事，幽默讽刺，道德现实主义",
+          "bio_zh": "英国18世纪小说家，以《汤姆·琼斯》奠定了英语小说叙事艺术的基础。其小说以广阔的社会画卷、生动的人物塑造和幽默的叙事风格著称，对后世英国小说影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "汤姆·琼斯",
+              "title_en": "The History of Tom Jones, a Foundling",
+              "year": 1749,
+              "genre_zh": "小说",
+              "description_zh": "弃儿汤姆·琼斯追求爱情与寻找身世的故事，以全景式的英国乡村社会描写和丰富的人物塑造，被誉为英国小说的里程碑。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/6593",
+              "public_domain": true
+            },
+            {
+              "title_zh": "约瑟夫·安德鲁斯",
+              "title_en": "Joseph Andrews",
+              "year": 1742,
+              "genre_zh": "喜剧小说",
+              "description_zh": "菲尔丁对理查森《帕米拉》的滑稽模仿，后发展为独立的喜剧杰作。主角约瑟夫与牧师亚当斯的路途历险批判了虚伪的道德说教，借助亚当斯这一堂吉诃德式人物展示真正的善良。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5765",
+              "public_domain": true
+            },
+            {
+              "title_zh": "阿米莉亚",
+              "title_en": "Amelia",
+              "year": 1751,
+              "genre_zh": "小说",
+              "description_zh": "菲尔丁最后一部小说，以深情的妻子阿米莉亚为中心，描写她丈夫布斯在债务监狱中的遭遇，是菲尔丁作品中最具感伤色彩和社会批判性的作品，对18世纪英国司法腐败有直接描写。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/55061",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "约翰·沃尔夫冈·冯·歌德",
+          "name_en": "Johann Wolfgang von Goethe",
+          "birth_year": 1749,
+          "death_year": 1832,
+          "nationality_zh": "德国",
+          "nationality_en": "Germany",
+          "style_zh": "浪漫主义与古典主义，戏剧，小说，抒情诗，文化综合体",
+          "bio_zh": "德国最伟大的作家，魏玛古典主义的代表人物。集诗人、剧作家、小说家、科学家于一身，《浮士德》是德国文学的顶峰之作，《少年维特之烦恼》引发了欧洲浪漫主义运动。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "浮士德",
+              "title_en": "Faust",
+              "year": 1808,
+              "genre_zh": "诗剧",
+              "description_zh": "博学的浮士德博士为追求知识与体验而与魔鬼靡菲斯特订约的故事，是德国文学最伟大的作品，探讨人类无尽的追求与意义。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2229",
+              "public_domain": true
+            },
+            {
+              "title_zh": "少年维特之烦恼",
+              "title_en": "The Sorrows of Young Werther",
+              "year": 1774,
+              "genre_zh": "书信体小说",
+              "description_zh": "以书信体叙述年轻人维特对已有婚约的绿蒂的单恋，最终以自杀告终，引发欧洲读者的广泛共鸣，掀起浪漫主义运动。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2527",
+              "public_domain": true
+            },
+            {
+              "title_zh": "浮士德（第二部）",
+              "title_en": "Faust Part Two",
+              "year": 1832,
+              "genre_zh": "诗剧",
+              "description_zh": "歌德晚年完成的《浮士德》第二部，更富哲学与象征意味，以浮士德的救赎结尾，代表歌德思想的成熟。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2229",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "弗里德里希·席勒",
+          "name_en": "Friedrich Schiller",
+          "birth_year": 1759,
+          "death_year": 1805,
+          "nationality_zh": "德国",
+          "nationality_en": "Germany",
+          "style_zh": "历史戏剧，浪漫理想主义，崇高美学，自由主题",
+          "bio_zh": "德国伟大的诗人、剧作家和思想家，与歌德并称为德国古典主义双子星。以《强盗》《唐卡洛斯》《威廉·退尔》等历史剧著称，《欢乐颂》后被贝多芬谱入《第九交响曲》。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "强盗",
+              "title_en": "The Robbers",
+              "year": 1781,
+              "genre_zh": "戏剧",
+              "description_zh": "席勒的处女作，描写两兄弟对立的命运，歌颂反抗暴政的精神，是德国狂飙突进运动的代表作之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/6782",
+              "public_domain": true
+            },
+            {
+              "title_zh": "欢乐颂",
+              "title_en": "Ode to Joy",
+              "year": 1785,
+              "genre_zh": "诗歌",
+              "description_zh": "颂扬人类自由与四海一家精神的诗歌，后被贝多芬谱入第九交响曲的最终合唱部分，成为欧盟的盟歌。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/6782",
+              "public_domain": true
+            },
+            {
+              "title_zh": "威廉·退尔",
+              "title_en": "William Tell",
+              "year": 1804,
+              "genre_zh": "历史剧",
+              "description_zh": "以瑞士独立英雄为主角，歌颂民族自由与对抗专制的精神，是席勒最后一部完成的戏剧，也是最受欢迎的作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2782",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "曹雪芹",
+          "name_en": "Cao Xueqin",
+          "birth_year": 1715,
+          "death_year": 1763,
+          "nationality_zh": "中国清代",
+          "nationality_en": "Qing Dynasty, China",
+          "style_zh": "章回体小说，百科全书式写作，诗意语言，悲剧美学",
+          "bio_zh": "中国最伟大的小说家，《红楼梦》的作者。出身于曾经显赫的贵族家庭，亲历家道中落，将这一生活经历融入小说创作。《红楼梦》是中国古典小说的最高峰，被誉为封建社会的百科全书。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "红楼梦",
+              "title_en": "Dream of the Red Chamber",
+              "year": 1791,
+              "genre_zh": "章回体小说",
+              "description_zh": "以贾宝玉与林黛玉、薛宝钗的爱情悲剧为主线，描绘贾府由盛转衰的家族史，是中国四大名著之首，代表中国古典小说的最高成就。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "红楼梦（大观园群像）",
+              "title_en": "Dream of the Red Chamber - Grand View Garden",
+              "year": 1791,
+              "genre_zh": "古典小说",
+              "description_zh": "《红楼梦》以大观园为核心的女儿世界叙写，诗社雅集、薛宝钗与林黛玉的竞争、宝黛金玉之争，构成中国古典文学最完整的青春乐园与其必然幻灭的悲剧对照，是全书精华所在。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "红楼梦（太虚幻境）",
+              "title_en": "Dream of the Red Chamber - Illusory Realm",
+              "year": 1791,
+              "genre_zh": "古典小说",
+              "description_zh": "《红楼梦》第五回，贾宝玉梦游太虚幻境，翻阅金陵十二钗图册，聆听组曲，预示全书主要人物的命运走向，是全书结构与象征体系的总纲，也是中国古典叙事中最具神秘主义色彩的篇章。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "蒲松龄",
+          "name_en": "Pu Songling",
+          "birth_year": 1640,
+          "death_year": 1715,
+          "nationality_zh": "中国清代",
+          "nationality_en": "Qing Dynasty, China",
+          "style_zh": "文言短篇小说，志怪传奇，批判现实，文笔典雅",
+          "bio_zh": "中国清代文学家，《聊斋志异》的作者。屡试不第，以塾师为生，将民间志怪传说加工为文学佳作，以鬼狐精怪的故事批判科举制度和社会黑暗。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "聊斋志异",
+              "title_en": "Strange Stories from a Chinese Studio",
+              "year": 1740,
+              "genre_zh": "文言短篇小说集",
+              "description_zh": "近500篇关于狐仙鬼怪的奇异故事集，以文言文写成，既有对民间传说的整理，又有对现实社会的深刻批判，是中国古代文言小说的集大成之作。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "聊斋志异（爱情篇）",
+              "title_en": "Strange Tales - Love Stories",
+              "year": 1740,
+              "genre_zh": "志怪短篇小说",
+              "description_zh": "《聊斋志异》中以人狐恋爱为主题的篇章，如《聂小倩》《阿绣》《连城》，以温柔多情的狐女与痴情书生的相遇，寄托作者对理想爱情的向往与对现实婚姻制度的批判。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "聊斋志异（科举讽刺篇）",
+              "title_en": "Strange Tales - Examination System Satire",
+              "year": 1740,
+              "genre_zh": "志怪短篇小说",
+              "description_zh": "《聊斋志异》中以科举制度为讽刺对象的篇章，如《叶生》《司文郎》《王子安》，蒲松龄以自身屡试不第的经历为底色，借鬼怪故事批判科举制度的不公与摧残人才。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "松尾芭蕉",
+          "name_en": "Matsuo Basho",
+          "birth_year": 1644,
+          "death_year": 1694,
+          "nationality_zh": "日本（江户时代）",
+          "nationality_en": "Japan (Edo Period)",
+          "style_zh": "俳句，禅意，旅行文学，季语，简洁意境深远",
+          "bio_zh": "日本最伟大的俳句诗人，将俳句提升为一种严肃的文学艺术形式。一生多次长途旅行，以旅行散记与俳句探索自然与人生，《奥之细道》是日本文学史上最重要的旅行文学作品之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "奥之细道",
+              "title_en": "The Narrow Road to the Deep North",
+              "year": 1689,
+              "genre_zh": "俳文（散文与俳句）",
+              "description_zh": "记录芭蕉1689年游历日本东北部的旅行散记，融合散文与俳句，是日本文学中最优美的旅行文学，也是俳文的代表作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/51741",
+              "public_domain": true
+            },
+            {
+              "title_zh": "古池",
+              "title_en": "Old Pond (haiku)",
+              "year": 1686,
+              "genre_zh": "俳句",
+              "description_zh": "古池や蛙飛び込む水の音——芭蕉最著名的俳句，以青蛙跳入古池的瞬间声音体现禅意的寂静与顿悟。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romanticism",
+      "name_zh": "浪漫主义",
+      "name_en": "Romanticism",
+      "period": "1780年 - 1850年",
+      "start_year": 1780,
+      "end_year": 1850,
+      "description_zh": "浪漫主义是对启蒙理性主义的反动，强调情感、想象力、个性自由和自然之美。英国出现了拜伦、雪莱、济慈等伟大诗人；法国有雨果的浪漫主义小说；德国有海涅的抒情诗；美国文学开始形成独特风格；俄国有普希金开创的诗歌传统。",
+      "color": "#D44E7B",
+      "regions": [
+        "英国",
+        "法国",
+        "德国",
+        "美国",
+        "俄国"
+      ],
+      "movements": [
+        {
+          "name_zh": "英国湖畔诗派",
+          "name_en": "Lake Poets",
+          "description_zh": "以华兹华斯、柯尔律治为代表，在英国湖区创作，强调自然与普通人的生活，开启英国浪漫主义诗歌。"
+        },
+        {
+          "name_zh": "拜伦式英雄",
+          "name_en": "Byronic Hero",
+          "description_zh": "以拜伦诗歌中的反叛英雄为原型，孤傲神秘、蔑视权威、带有悲剧色彩的文学人物类型，影响了整个浪漫主义文学。"
+        },
+        {
+          "name_zh": "哥特文学",
+          "name_en": "Gothic Literature",
+          "description_zh": "以超自然、恐怖、黑暗氛围为特征的浪漫主义支流，以玛丽·雪莱《弗兰肯斯坦》等为代表。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "乔治·戈登·拜伦",
+          "name_en": "George Gordon Byron",
+          "birth_year": 1788,
+          "death_year": 1824,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "抒情史诗，叙事长诗，浪漫讽刺，拜伦式英雄",
+          "bio_zh": "英国浪漫主义诗人，以放荡不羁的生活方式和充满激情的诗歌著称。主动参与希腊独立战争，最终病逝于希腊。《唐璜》和《恰尔德·哈罗德游记》是其代表作，拜伦式英雄已成文学经典类型。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "恰尔德·哈罗德游记",
+              "title_en": "Childe Harold's Pilgrimage",
+              "year": 1812,
+              "genre_zh": "叙事长诗",
+              "description_zh": "以旅行为框架的浪漫主义长诗，描写一位厌世青年游历欧洲各地，反映拜伦对人生与政治的感慨，使他一举成名。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5131",
+              "public_domain": true
+            },
+            {
+              "title_zh": "唐璜",
+              "title_en": "Don Juan",
+              "year": 1819,
+              "genre_zh": "讽刺叙事长诗",
+              "description_zh": "以西班牙传奇人物唐璜为主角的长诗，共16章，融合浪漫主义与讽刺，对欧洲政治和社会风气进行辛辣批判。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/21700",
+              "public_domain": true
+            },
+            {
+              "title_zh": "曼弗雷德",
+              "title_en": "Manfred",
+              "year": 1817,
+              "genre_zh": "戏剧诗",
+              "description_zh": "以阿尔卑斯山为背景，描写一位被内疚折磨的孤独英雄与超自然力量对抗的戏剧诗，是拜伦式英雄形象的典型代表。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4615",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "珀西·比希·雪莱",
+          "name_en": "Percy Bysshe Shelley",
+          "birth_year": 1792,
+          "death_year": 1822,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "抒情诗，哲学诗，理想主义，革命精神",
+          "bio_zh": "英国浪漫主义诗人，以革命精神和对自由的渴望著称。30岁溺死于意大利海湾，但留下了《西风颂》《普罗米修斯解放了》等珍贵诗作，被誉为诗人中的诗人。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "西风颂",
+              "title_en": "Ode to the West Wind",
+              "year": 1819,
+              "genre_zh": "颂诗",
+              "description_zh": "以秋天的西风为意象，歌颂变革的力量，冬天来了，春天还会远吗？这一名句成为对希望的永恒表达。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4800",
+              "public_domain": true
+            },
+            {
+              "title_zh": "普罗米修斯解放了",
+              "title_en": "Prometheus Unbound",
+              "year": 1820,
+              "genre_zh": "诗剧",
+              "description_zh": "以古希腊神话普罗米修斯为主角，歌颂人类反抗暴政与追求自由精神的诗剧，是雪莱最雄心勃勃的作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4800",
+              "public_domain": true
+            },
+            {
+              "title_zh": "奥兹曼迪亚斯",
+              "title_en": "Ozymandias",
+              "year": 1818,
+              "genre_zh": "十四行诗",
+              "description_zh": "以古埃及废墟中的雕像为意象，讽刺人类权势的短暂与历史的无情，是英语文学中最著名的十四行诗之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4800",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "约翰·济慈",
+          "name_en": "John Keats",
+          "birth_year": 1795,
+          "death_year": 1821,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "感官丰富的抒情诗，负向能力，美与真的探索",
+          "bio_zh": "英国最具感官美感的浪漫主义诗人，仅活到25岁便因肺结核逝世，却留下无数佳作。他的颂诗和诗作以感官意象丰富、对美与死亡的深刻感悟著称，被誉为英国最具天赋的诗人之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "夜莺颂",
+              "title_en": "Ode to a Nightingale",
+              "year": 1819,
+              "genre_zh": "颂诗",
+              "description_zh": "以聆听夜莺歌声为引子，沉浸于对美与死亡、现实与永恒的冥想，是英国浪漫主义诗歌中最完美的颂诗之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2490",
+              "public_domain": true
+            },
+            {
+              "title_zh": "希腊古瓮颂",
+              "title_en": "Ode on a Grecian Urn",
+              "year": 1819,
+              "genre_zh": "颂诗",
+              "description_zh": "以希腊古瓮上凝固的美为主题，探讨艺术的永恒与人生的短暂，以美即真理，真理即美的哲思著称。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2490",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "威廉·布莱克",
+          "name_en": "William Blake",
+          "birth_year": 1757,
+          "death_year": 1827,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "神秘主义，象征诗，自创神话体系，版画诗集",
+          "bio_zh": "英国诗人、版画师和神秘主义者，浪漫主义的先驱之一。他自行印制诗集与版画，构建了独特的神话宇宙。《天真之歌》与《经验之歌》以天真与经验的对立探索人类处境，预示了现代主义。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "天真之歌与经验之歌",
+              "title_en": "Songs of Innocence and Experience",
+              "year": 1794,
+              "genre_zh": "诗集",
+              "description_zh": "以天真与经验两种对立视角探索人类灵魂处境的诗集，羊羔与老虎的对立象征，是英国诗歌中最深刻的哲学性诗集之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1934",
+              "public_domain": true
+            },
+            {
+              "title_zh": "耶路撒冷",
+              "title_en": "Jerusalem: The Emanation of the Giant Albion",
+              "year": 1820,
+              "genre_zh": "神话诗",
+              "description_zh": "布莱克晚期的史诗级神话诗，以自创的神话人物探索人类堕落与救赎，是其神话体系的最终陈述。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/8522",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "维克多·雨果",
+          "name_en": "Victor Hugo",
+          "birth_year": 1802,
+          "death_year": 1885,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "浪漫主义小说，史诗性叙事，社会批判，政治理想主义",
+          "bio_zh": "法国最伟大的浪漫主义作家，政治家和社会活动家。以《悲惨世界》《巴黎圣母院》等小说探讨社会不公与人性救赎，被誉为法国国民作家，其葬礼超过200万人参加。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "悲惨世界",
+              "title_en": "Les Misérables",
+              "year": 1862,
+              "genre_zh": "小说",
+              "description_zh": "以冉阿让从囚犯到圣人的转变为主线，描绘19世纪法国底层社会的苦难，是世界文学中最伟大的人道主义小说之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/135",
+              "public_domain": true
+            },
+            {
+              "title_zh": "巴黎圣母院",
+              "title_en": "The Hunchback of Notre-Dame",
+              "year": 1831,
+              "genre_zh": "小说",
+              "description_zh": "以15世纪巴黎圣母院为背景，讲述卡西莫多、爱斯梅拉达和弗罗洛三者之间的悲剧故事，是法国浪漫主义小说的代表作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2610",
+              "public_domain": true
+            },
+            {
+              "title_zh": "九三年",
+              "title_en": "Ninety-Three",
+              "year": 1874,
+              "genre_zh": "小说",
+              "description_zh": "以法国大革命中的恐怖统治时期为背景，探讨革命与人性、共和与王权之间的冲突，是雨果晚年最重要的小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/10131",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "大仲马",
+          "name_en": "Alexandre Dumas (père)",
+          "birth_year": 1802,
+          "death_year": 1870,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "历史冒险小说，紧凑情节，连载小说，通俗文学",
+          "bio_zh": "法国最多产的浪漫主义通俗小说家，以历史冒险小说著称。《三个火枪手》《基督山伯爵》是世界上最广泛阅读的法语小说，其一气呵成的叙事风格和引人入胜的情节至今仍广受读者喜爱。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "三个火枪手",
+              "title_en": "The Three Musketeers",
+              "year": 1844,
+              "genre_zh": "历史冒险小说",
+              "description_zh": "年轻的达达尼昂从加斯科涅来到巴黎，加入王家火枪队，与阿托斯、波尔多斯、阿拉密斯三名火枪手共同冒险，是法国最受欢迎的历史小说之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1257",
+              "public_domain": true
+            },
+            {
+              "title_zh": "基督山伯爵",
+              "title_en": "The Count of Monte Cristo",
+              "year": 1844,
+              "genre_zh": "复仇冒险小说",
+              "description_zh": "水手埃德蒙·唐泰斯被诬陷入狱，越狱后以基督山伯爵之名进行漫长复仇的故事，是世界文学中最精彩的复仇故事之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1184",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "海因里希·海涅",
+          "name_en": "Heinrich Heine",
+          "birth_year": 1797,
+          "death_year": 1856,
+          "nationality_zh": "德国",
+          "nationality_en": "Germany",
+          "style_zh": "抒情诗，政治讽刺，浪漫主义与讽刺的结合，散文诗",
+          "bio_zh": "德国最重要的浪漫主义诗人之一，后期转向政治讽刺。作为犹太裔知识分子，一生流亡法国巴黎，以《诗歌集》和政治散文著称，其诗歌被舒曼、布拉姆斯等谱成无数艺术歌曲。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "诗歌集",
+              "title_en": "Buch der Lieder",
+              "year": 1827,
+              "genre_zh": "抒情诗集",
+              "description_zh": "汇集海涅早期爱情抒情诗的诗集，以失落的爱情和浪漫讽刺为主题，许多诗篇被谱成艺术歌曲广为传唱。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/22322",
+              "public_domain": true
+            },
+            {
+              "title_zh": "德国：冬天的童话",
+              "title_en": "Germany: A Winter's Tale",
+              "year": 1844,
+              "genre_zh": "政治讽刺长诗",
+              "description_zh": "以从巴黎返回德国的旅程为主线，对德国政治保守主义进行辛辣讽刺的长诗，是德国政治讽刺诗歌的代表作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/48920",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "埃德加·爱伦·坡",
+          "name_en": "Edgar Allan Poe",
+          "birth_year": 1809,
+          "death_year": 1849,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "哥特短篇小说，心理恐怖，推理小说，象征主义诗歌",
+          "bio_zh": "美国浪漫主义作家，哥特文学和推理小说的奠基人。他的短篇小说以心理恐怖和哥特氛围著称，《莫格街谋杀案》开创了现代推理小说，诗歌《乌鸦》是英语文学中最著名的诗歌之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "乌鸦",
+              "title_en": "The Raven",
+              "year": 1845,
+              "genre_zh": "叙事诗",
+              "description_zh": "失去爱人的诗人在深夜与一只只说永不的乌鸦对话的诗歌，以完美的音乐性和哥特氛围成为英语文学最著名的诗歌之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2147",
+              "public_domain": true
+            },
+            {
+              "title_zh": "厄舍屋的倒塌",
+              "title_en": "The Fall of the House of Usher",
+              "year": 1839,
+              "genre_zh": "短篇小说",
+              "description_zh": "描写探访神秘衰败的厄舍家族，最终房屋与家族同归于尽的哥特故事，是美国哥特文学最重要的作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/932",
+              "public_domain": true
+            },
+            {
+              "title_zh": "莫格街谋杀案",
+              "title_en": "The Murders in the Rue Morgue",
+              "year": 1841,
+              "genre_zh": "推理小说",
+              "description_zh": "世界上第一篇现代侦探小说，塑造了推理侦探杜宾的形象，开创了推理小说这一重要文学类型。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2147",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "亚历山大·谢尔盖耶维奇·普希金",
+          "name_en": "Alexander Pushkin",
+          "birth_year": 1799,
+          "death_year": 1837,
+          "nationality_zh": "俄国",
+          "nationality_en": "Russia",
+          "style_zh": "抒情诗，叙事诗，现实主义诗体小说，悲喜剧",
+          "bio_zh": "俄国文学之父，俄国浪漫主义文学的奠基人。以其完美的语言和对俄语的锤炼塑造了现代俄语文学语言。《叶甫盖尼·奥涅金》被誉为俄国生活的百科全书，他在决斗中死亡震动了整个俄国。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "叶甫盖尼·奥涅金",
+              "title_en": "Eugene Onegin",
+              "year": 1833,
+              "genre_zh": "诗体小说",
+              "description_zh": "以奥涅金与塔吉雅娜的爱情错失为主线的诗体小说，被誉为俄国生活的百科全书，是俄国文学的核心经典。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/23997",
+              "public_domain": true
+            },
+            {
+              "title_zh": "鲁斯兰与柳德米拉",
+              "title_en": "Ruslan and Lyudmila",
+              "year": 1820,
+              "genre_zh": "叙事诗",
+              "description_zh": "以俄罗斯民间传说为基础的骑士传奇诗歌，是普希金的成名作，格林卡将其改编为歌剧。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/56558",
+              "public_domain": true
+            },
+            {
+              "title_zh": "黑桃皇后",
+              "title_en": "The Queen of Spades",
+              "year": 1834,
+              "genre_zh": "短篇小说",
+              "description_zh": "一个年轻军官为获取赌牌秘密而走向毁灭的故事，是俄国短篇小说的经典之作，后被柴可夫斯基改编为歌剧。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3750",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "米哈伊尔·莱蒙托夫",
+          "name_en": "Mikhail Lermontov",
+          "birth_year": 1814,
+          "death_year": 1841,
+          "nationality_zh": "俄国",
+          "nationality_en": "Russia",
+          "style_zh": "浪漫主义诗歌，心理小说，拜伦式英雄，简洁写实",
+          "bio_zh": "俄国浪漫主义诗人和小说家，在决斗中死于26岁。《当代英雄》是俄国最早的心理小说之一，以毕巧林这一拜伦式英雄形象深刻探索多余人主题，对后来的俄国文学影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "当代英雄",
+              "title_en": "A Hero of Our Time",
+              "year": 1840,
+              "genre_zh": "心理小说",
+              "description_zh": "俄国第一部重要的心理现实主义小说，以毕巧林这位孤傲冷酷的拜伦式英雄为主角，探索多余人的精神困境。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/913",
+              "public_domain": true
+            },
+            {
+              "title_zh": "恶魔",
+              "title_en": "The Demon",
+              "year": 1842,
+              "genre_zh": "叙事长诗",
+              "description_zh": "以一个为爱情而堕落的魔鬼与凡间女子的爱情悲剧为主题，是莱蒙托夫最重要的诗歌，充满拜伦式浪漫主义精神。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/63126",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "沃尔特·惠特曼",
+          "name_en": "Walt Whitman",
+          "birth_year": 1819,
+          "death_year": 1892,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "自由诗，长行诗，民主精神，自我与宇宙的统一",
+          "bio_zh": "美国最重要的诗人，现代自由诗的奠基者。《草叶集》以前所未有的形式颂扬美国民主与人类身体，彻底改变了英语诗歌的面貌。他的影响延伸至全球各地的现代诗歌传统。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "草叶集",
+              "title_en": "Leaves of Grass",
+              "year": 1855,
+              "genre_zh": "诗集",
+              "description_zh": "惠特曼一生反复修订的诗集，以《自我之歌》为核心，颂扬美国民主精神与人类身体，是美国诗歌的奠基之作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1322",
+              "public_domain": true
+            },
+            {
+              "title_zh": "当紫丁香最近在庭院里开放",
+              "title_en": "When Lilacs Last in the Dooryard Bloom'd",
+              "year": 1865,
+              "genre_zh": "悼亡诗",
+              "description_zh": "林肯遇刺后惠特曼创作的悼亡诗，以丁香、星辰和夜莺为象征，被誉为美国最伟大的悼亡诗。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1322",
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realism",
+      "name_zh": "现实主义/自然主义",
+      "name_en": "Realism & Naturalism",
+      "period": "1850年 - 1900年",
+      "start_year": 1850,
+      "end_year": 1900,
+      "description_zh": "现实主义文学以科学精神审视社会现实，反对浪漫主义的理想化。法国的巴尔扎克、福楼拜、左拉、莫泊桑构建了现实主义的高峰；俄国以托尔斯泰、陀思妥耶夫斯基、契诃夫居于世界文学之巅；英国有狄更斯的社会批判小说；美国有马克·吐温的幽默现实主义；北欧的易卜生开创了现代戏剧。",
+      "color": "#5A8A50",
+      "regions": [
+        "法国",
+        "俄国",
+        "英国",
+        "美国",
+        "挪威"
+      ],
+      "movements": [
+        {
+          "name_zh": "现实主义",
+          "name_en": "Realism",
+          "description_zh": "以科学和客观的态度描写社会现实，关注普通人的日常生活，批判社会不公，反对浪漫化和理想化。"
+        },
+        {
+          "name_zh": "自然主义",
+          "name_en": "Naturalism",
+          "description_zh": "以左拉为代表，将科学决定论引入文学，认为人物的行为由遗传和环境决定，以客观记录取代道德评判。"
+        },
+        {
+          "name_zh": "心理现实主义",
+          "name_en": "Psychological Realism",
+          "description_zh": "以陀思妥耶夫斯基为代表，深入探索人物的心理深度、道德困境和宗教疑问，开创了现代心理小说传统。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "列夫·托尔斯泰",
+          "name_en": "Leo Tolstoy",
+          "birth_year": 1828,
+          "death_year": 1910,
+          "nationality_zh": "俄国",
+          "nationality_en": "Russia",
+          "style_zh": "史诗性现实主义，心理分析，道德探讨，宽广的社会全景",
+          "bio_zh": "俄国最伟大的作家，世界文学的泰斗。以《战争与和平》和《安娜·卡列尼娜》奠定了现实主义小说的最高标准。晚年皈依其独创的基督教和平主义，对甘地和20世纪社会运动产生深远影响。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "战争与和平",
+              "title_en": "War and Peace",
+              "year": 1869,
+              "genre_zh": "小说",
+              "description_zh": "以拿破仑入侵俄国为背景，描绘数百个人物命运的史诗性巨著，被誉为世界文学史上最伟大的小说之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2600",
+              "public_domain": true
+            },
+            {
+              "title_zh": "安娜·卡列尼娜",
+              "title_en": "Anna Karenina",
+              "year": 1878,
+              "genre_zh": "小说",
+              "description_zh": "以贵族妇女安娜为追求爱情而放弃家庭最终走向毁灭为主线，深刻探讨爱情、家庭与社会道德，被视为完美的长篇小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1399",
+              "public_domain": true
+            },
+            {
+              "title_zh": "伊万·伊里奇之死",
+              "title_en": "The Death of Ivan Ilyich",
+              "year": 1886,
+              "genre_zh": "中篇小说",
+              "description_zh": "以一个普通法官面对死亡时的精神历程为主题，被誉为文学史上对死亡心理最深刻的描写之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/600",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "费奥多尔·陀思妥耶夫斯基",
+          "name_en": "Fyodor Dostoevsky",
+          "birth_year": 1821,
+          "death_year": 1881,
+          "nationality_zh": "俄国",
+          "nationality_en": "Russia",
+          "style_zh": "心理现实主义，存在主义，多声部叙事，宗教与道德深度",
+          "bio_zh": "俄国最深刻的心理现实主义作家，存在主义文学的先驱。曾被判处死刑，临刑前获赦改判西伯利亚流放，这一经历深刻影响了其创作。《罪与罚》《卡拉马佐夫兄弟》是世界文学的顶峰之作。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "罪与罚",
+              "title_en": "Crime and Punishment",
+              "year": 1866,
+              "genre_zh": "小说",
+              "description_zh": "大学生拉斯科利尼科夫为验证超人哲学而杀人，继而在罪恶与救赎之间挣扎的心理小说，是存在主义文学的奠基之作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2554",
+              "public_domain": true
+            },
+            {
+              "title_zh": "卡拉马佐夫兄弟",
+              "title_en": "The Brothers Karamazov",
+              "year": 1880,
+              "genre_zh": "小说",
+              "description_zh": "以卡拉马佐夫父子的家庭悲剧为框架，探讨信仰与怀疑、自由与道德责任，被誉为陀思妥耶夫斯基最成熟的作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/28054",
+              "public_domain": true
+            },
+            {
+              "title_zh": "白痴",
+              "title_en": "The Idiot",
+              "year": 1869,
+              "genre_zh": "小说",
+              "description_zh": "描写一位具有基督式纯洁善良性格的梅什金公爵在现实世界碰壁的故事，是陀思妥耶夫斯基对善与美的文学探索。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2638",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "安东·契诃夫",
+          "name_en": "Anton Chekhov",
+          "birth_year": 1860,
+          "death_year": 1904,
+          "nationality_zh": "俄国",
+          "nationality_en": "Russia",
+          "style_zh": "短篇小说，戏剧，含蓄，冰山原则，日常生活的哀愁",
+          "bio_zh": "俄国最伟大的短篇小说家和剧作家，现代短篇小说的奠基人之一。他的作品以含蓄、不动声色地描写日常生活中的悲剧见长，《海鸥》《三姐妹》《樱桃园》是现代戏剧的经典。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "樱桃园",
+              "title_en": "The Cherry Orchard",
+              "year": 1904,
+              "genre_zh": "戏剧",
+              "description_zh": "描写贵族家庭因无力还债而失去樱桃园的故事，以悲喜交融的方式展现旧俄社会的衰落与新时代的来临。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7986",
+              "public_domain": true
+            },
+            {
+              "title_zh": "第六病房",
+              "title_en": "Ward No. 6",
+              "year": 1892,
+              "genre_zh": "中篇小说",
+              "description_zh": "以省立精神病院为背景，描写一位医生与精神病人的哲学对话，是契诃夫对沙皇俄国社会最深刻的隐喻性批判。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/13413",
+              "public_domain": true
+            },
+            {
+              "title_zh": "三姐妹",
+              "title_en": "Three Sisters",
+              "year": 1901,
+              "genre_zh": "戏剧",
+              "description_zh": "描写三姐妹渴望离开外省小城前往莫斯科的梦想不断落空的故事，以平静的笔触写出人类对理想生活的渴望与现实的落差。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7986",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "查尔斯·狄更斯",
+          "name_en": "Charles Dickens",
+          "birth_year": 1812,
+          "death_year": 1870,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "社会批判现实主义，连载小说，鲜明人物塑造，幽默与感伤并存",
+          "bio_zh": "英国维多利亚时代最伟大的小说家，以对工业革命时代社会不公的批判著称。童年的贫苦工厂经历融入多部小说，以《双城记》《雾都孤儿》《大卫·科波菲尔》等作品深刻描写底层社会的苦难。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "双城记",
+              "title_en": "A Tale of Two Cities",
+              "year": 1859,
+              "genre_zh": "历史小说",
+              "description_zh": "以法国大革命为背景，在伦敦与巴黎两座城市间展开的爱情与牺牲故事，是最广泛阅读的英语小说之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/98",
+              "public_domain": true
+            },
+            {
+              "title_zh": "雾都孤儿",
+              "title_en": "Oliver Twist",
+              "year": 1838,
+              "genre_zh": "社会小说",
+              "description_zh": "孤儿奥利弗在维多利亚时代伦敦底层社会挣扎求生的故事，是狄更斯对贫困与社会不公最有力的批判之作。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/730",
+              "public_domain": true
+            },
+            {
+              "title_zh": "远大前程",
+              "title_en": "Great Expectations",
+              "year": 1861,
+              "genre_zh": "成长小说",
+              "description_zh": "孤儿皮普从贫穷铁匠辅助工到伦敦绅士的成长历程，探讨阶级、道德与真正幸福的意义，是狄更斯最成熟的作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1400",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "奥诺雷·德·巴尔扎克",
+          "name_en": "Honoré de Balzac",
+          "birth_year": 1799,
+          "death_year": 1850,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "现实主义小说，全景社会描写，金钱与欲望主题，人物系列",
+          "bio_zh": "法国现实主义文学的奠基人，《人间喜剧》的创作者。以90余部小说和故事描绘了整个法国社会的众生相，从贵族到市民，从银行家到流浪汉，被视为19世纪法国社会史的文学记录。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "高老头",
+              "title_en": "Père Goriot",
+              "year": 1835,
+              "genre_zh": "小说",
+              "description_zh": "描写巴黎公寓中衰落贵族老人高老头被两个女儿遗弃的故事，以及年轻人拉斯蒂涅在巴黎上流社会的蜕变，是《人间喜剧》的核心作品。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1237",
+              "public_domain": true
+            },
+            {
+              "title_zh": "幻灭",
+              "title_en": "Lost Illusions",
+              "year": 1843,
+              "genre_zh": "小说",
+              "description_zh": "外省青年诗人吕西安到巴黎寻梦，在文学界与社交界经历成功与失败的三部曲，是《人间喜剧》中最宏大的作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/13159",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "居斯塔夫·福楼拜",
+          "name_en": "Gustave Flaubert",
+          "birth_year": 1821,
+          "death_year": 1880,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "现实主义，精确文体，恰切词语（le mot juste），客观叙事，零距离描写",
+          "bio_zh": "法国现实主义文学大师，以精益求精的文体著称。《包法利夫人》以客观而精确的笔触描写一位外省医生妻子的通奸与幻灭，对自由间接引语的使用开创了现代小说的叙事技巧。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "包法利夫人",
+              "title_en": "Madame Bovary",
+              "year": 1857,
+              "genre_zh": "小说",
+              "description_zh": "外省医生妻子爱玛追求浪漫幻想陷入通奸与债务最终服毒自杀的故事，是法国现实主义小说的经典，曾因伤风败俗被起诉。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2413",
+              "public_domain": true
+            },
+            {
+              "title_zh": "情感教育",
+              "title_en": "Sentimental Education",
+              "year": 1869,
+              "genre_zh": "小说",
+              "description_zh": "描写年轻人弗雷德里克在1848年革命前后的巴黎追求爱情与理想的成长故事，是现代小说中对青春幻灭的深刻描绘。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/1243",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "居伊·德·莫泊桑",
+          "name_en": "Guy de Maupassant",
+          "birth_year": 1850,
+          "death_year": 1893,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "短篇小说，简洁精准，结尾反转，现实与讽刺",
+          "bio_zh": "法国最重要的短篇小说家，与契诃夫并称世界短篇小说的两大宗师。一生创作约300篇短篇小说，以精练的语言、客观的观察和意味深长的结尾著称，对世界各地短篇小说创作影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "羊脂球",
+              "title_en": "Ball of Fat (Boule de Suif)",
+              "year": 1880,
+              "genre_zh": "短篇小说",
+              "description_zh": "普法战争期间，被同行旅客利用后又抛弃的妓女羊脂球的故事，是法国短篇小说的经典，讽刺社会虚伪。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3090",
+              "public_domain": true
+            },
+            {
+              "title_zh": "项链",
+              "title_en": "The Necklace",
+              "year": 1884,
+              "genre_zh": "短篇小说",
+              "description_zh": "因借来的钻石项链丢失而耗尽一生还债，最后发现项链是假的故事，是莫泊桑最著名的短篇小说，以命运的反讽打动人心。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/3090",
+              "public_domain": true
+            },
+            {
+              "title_zh": "一生",
+              "title_en": "A Life",
+              "year": 1883,
+              "genre_zh": "小说",
+              "description_zh": "描写一位诺曼底贵族女子从憧憬到幻灭的一生，是莫泊桑唯一一部完整描绘女性人生历程的长篇小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/21327",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "马克·吐温",
+          "name_en": "Mark Twain",
+          "birth_year": 1835,
+          "death_year": 1910,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "幽默讽刺，地方色彩，口语化叙事，美国方言",
+          "bio_zh": "美国最重要的现实主义作家，美国文学的父亲。以《汤姆·索亚历险记》《哈克贝利·费恩历险记》描绘美国南方的童年生活与种族问题，海明威称赞《哈克贝利·费恩历险记》是所有美国现代文学的源头。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "哈克贝利·费恩历险记",
+              "title_en": "Adventures of Huckleberry Finn",
+              "year": 1884,
+              "genre_zh": "小说",
+              "description_zh": "以白人男孩哈克与逃跑奴隶吉姆沿密西西比河漂流的故事批判种族奴役制度，被誉为美国第一部伟大的小说。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/76",
+              "public_domain": true
+            },
+            {
+              "title_zh": "汤姆·索亚历险记",
+              "title_en": "The Adventures of Tom Sawyer",
+              "year": 1876,
+              "genre_zh": "小说",
+              "description_zh": "以密西西比河畔小镇为背景，描写顽皮男孩汤姆·索亚的童年冒险，是美国文学中童年生活最生动的描绘之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/74",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "亨里克·易卜生",
+          "name_en": "Henrik Ibsen",
+          "birth_year": 1828,
+          "death_year": 1906,
+          "nationality_zh": "挪威",
+          "nationality_en": "Norway",
+          "style_zh": "问题剧，写实主义戏剧，社会批判，心理深度",
+          "bio_zh": "挪威剧作家，现代戏剧之父。以描写社会问题（婚姻、女权、社会虚伪）的散文剧颠覆了维多利亚时代戏剧传统，对后来萧伯纳、契诃夫、斯特林堡等戏剧家影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "玩偶之家",
+              "title_en": "A Doll's House",
+              "year": 1879,
+              "genre_zh": "戏剧",
+              "description_zh": "娜拉最终出走家门成为女权主义戏剧的标志性时刻，是世界戏剧史上最有影响力的女权主义作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2552",
+              "public_domain": true
+            },
+            {
+              "title_zh": "群鬼",
+              "title_en": "Ghosts",
+              "year": 1881,
+              "genre_zh": "戏剧",
+              "description_zh": "以梅毒遗传为隐喻，揭示道德虚伪对家庭的毁灭性影响，在当时被认为题材过于大胆而遭到普遍谴责。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2552",
+              "public_domain": true
+            },
+            {
+              "title_zh": "野鸭",
+              "title_en": "The Wild Duck",
+              "year": 1884,
+              "genre_zh": "戏剧",
+              "description_zh": "探讨理想主义者强行揭示真相反而摧毁家庭幸福的故事，是易卜生最复杂也最具哲学意味的戏剧之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4520",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "埃米尔·左拉",
+          "name_en": "Émile Zola",
+          "birth_year": 1840,
+          "death_year": 1902,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "自然主义，科学决定论，全景社会画面，实验小说",
+          "bio_zh": "法国自然主义文学的领袖，以《卢贡-马卡尔家族》系列描绘第二帝国时代法国社会全景。他以遗传和社会环境决定人物命运，《萌芽》对矿工处境的描写激起社会轰动。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "萌芽",
+              "title_en": "Germinal",
+              "year": 1885,
+              "genre_zh": "小说",
+              "description_zh": "描写北法矿区工人在极度贫困与压迫下发动罢工的故事，是法国工人阶级文学最重要的作品，也是自然主义小说的高峰。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5711",
+              "public_domain": true
+            },
+            {
+              "title_zh": "娜娜",
+              "title_en": "Nana",
+              "year": 1880,
+              "genre_zh": "小说",
+              "description_zh": "矿区出身的女子娜娜成为巴黎名妓，以美色毁灭上流阶级男性的故事，是左拉对第二帝国道德腐败的批判。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5250",
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modernism",
+      "name_zh": "现代主义",
+      "name_en": "Modernism",
+      "period": "1900年 - 1945年",
+      "start_year": 1900,
+      "end_year": 1945,
+      "description_zh": "现代主义是20世纪初对传统艺术形式的革命性突破，以意识流、碎片化叙事和形式实验为标志。爱尔兰有乔伊斯和叶芝；英国有伍尔夫；美国有菲茨杰拉德、海明威、福克纳；法国有普鲁斯特；德语文学有卡夫卡、里尔克、托马斯·曼；日本有芥川龙之介和川端康成；中国有鲁迅、老舍、沈从文；印度有泰戈尔。",
+      "color": "#8B4F9E",
+      "regions": [
+        "爱尔兰",
+        "英国",
+        "美国",
+        "法国",
+        "德奥",
+        "日本",
+        "中国",
+        "印度"
+      ],
+      "movements": [
+        {
+          "name_zh": "意识流",
+          "name_en": "Stream of Consciousness",
+          "description_zh": "以内心独白和非线性叙事模拟人物意识流动，乔伊斯、伍尔夫将其推至极致，彻底改变了小说叙事方式。"
+        },
+        {
+          "name_zh": "意象主义",
+          "name_en": "Imagism",
+          "description_zh": "以庞德为核心的诗歌运动，强调精确意象、自由诗形式和去掉多余词语，是英语现代主义诗歌的起点。"
+        },
+        {
+          "name_zh": "迷失的一代",
+          "name_en": "Lost Generation",
+          "description_zh": "一战后美国流亡欧洲的作家群体，以海明威、菲茨杰拉德为代表，以幻灭感和简约文体描写战后一代的精神危机。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "詹姆斯·乔伊斯",
+          "name_en": "James Joyce",
+          "birth_year": 1882,
+          "death_year": 1941,
+          "nationality_zh": "爱尔兰",
+          "nationality_en": "Ireland",
+          "style_zh": "意识流，语言实验，神话结构，日常史诗化",
+          "bio_zh": "爱尔兰最伟大的作家，20世纪最具革命性的文学实验者。以《都柏林人》《一位年轻艺术家的肖像》到《尤利西斯》逐步推进语言与形式实验，《尤利西斯》是现代主义文学的里程碑。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "尤利西斯",
+              "title_en": "Ulysses",
+              "year": 1922,
+              "genre_zh": "小说",
+              "description_zh": "以奥德修斯漫游为神话框架，描写1904年6月16日都柏林一天内布鲁姆等人的内心世界，是意识流小说的巅峰，现代主义文学的最高成就。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4300",
+              "public_domain": true
+            },
+            {
+              "title_zh": "都柏林人",
+              "title_en": "Dubliners",
+              "year": 1914,
+              "genre_zh": "短篇小说集",
+              "description_zh": "15篇描写都柏林各阶层人物精神瘫痪状态的短篇小说集，以《死者》为压轴，是现代短篇小说的经典。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/2814",
+              "public_domain": true
+            },
+            {
+              "title_zh": "一位年轻艺术家的肖像",
+              "title_en": "A Portrait of the Artist as a Young Man",
+              "year": 1916,
+              "genre_zh": "自传体小说",
+              "description_zh": "以斯蒂芬·迪达勒斯为主角，描写一个敏感青年在爱尔兰天主教社会中觉醒并选择流亡以寻求艺术自由的成长故事。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/4217",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "威廉·巴特勒·叶芝",
+          "name_en": "W. B. Yeats",
+          "birth_year": 1865,
+          "death_year": 1939,
+          "nationality_zh": "爱尔兰",
+          "nationality_en": "Ireland",
+          "style_zh": "象征主义，爱尔兰神话，神秘主义，玫瑰意象",
+          "bio_zh": "爱尔兰诗人，1923年诺贝尔文学奖得主，被誉为20世纪最伟大的英语诗人之一。从早期浪漫主义象征诗到后期现代主义，其诗歌深深植根于爱尔兰神话与政治，以及对永恒美与革命激情的探索。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "第二次降临",
+              "title_en": "The Second Coming",
+              "year": 1919,
+              "genre_zh": "诗歌",
+              "description_zh": "一战后创作，以中心崩溃、万物瓦解为意象描绘世界的混乱，是20世纪被引用最多的英语诗歌之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/33/",
+              "public_domain": true
+            },
+            {
+              "title_zh": "驶向拜占庭",
+              "title_en": "Sailing to Byzantium",
+              "year": 1928,
+              "genre_zh": "诗歌",
+              "description_zh": "以拜占庭为永恒艺术与精神世界的象征，探讨肉体老朽与艺术永恒的对立，是叶芝晚期最重要的诗作。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "茵纳斯弗里岛",
+              "title_en": "The Lake Isle of Innisfree",
+              "year": 1893,
+              "genre_zh": "诗歌",
+              "description_zh": "叶芝最著名的早期诗作，以爱尔兰湖中小岛为精神归宿，表达对宁静自然生活的向往，是爱尔兰民族诗歌的代表。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/33/",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "弗吉尼亚·伍尔夫",
+          "name_en": "Virginia Woolf",
+          "birth_year": 1882,
+          "death_year": 1941,
+          "nationality_zh": "英国",
+          "nationality_en": "England",
+          "style_zh": "意识流，诗意散文，女性主义，心理现代主义",
+          "bio_zh": "英国现代主义文学最重要的女作家，意识流小说的先驱之一。布鲁姆斯伯里文学圈的核心成员，以《达洛威夫人》《到灯塔去》和散文《一间自己的房间》对女性写作的论述影响了整个20世纪的女性文学。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "达洛威夫人",
+              "title_en": "Mrs Dalloway",
+              "year": 1925,
+              "genre_zh": "意识流小说",
+              "description_zh": "描写克拉丽莎·达洛威在伦敦一天准备晚宴的故事，以意识流技法展现多个人物的内心世界，是英国现代主义小说的代表作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "到灯塔去",
+              "title_en": "To the Lighthouse",
+              "year": 1927,
+              "genre_zh": "意识流小说",
+              "description_zh": "以拉姆齐一家两次造访苏格兰灯塔之间的漫长等待为结构，探索时间、记忆、艺术与母性，是伍尔夫最成熟的小说。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "一间自己的房间",
+              "title_en": "A Room of One's Own",
+              "year": 1929,
+              "genre_zh": "散文",
+              "description_zh": "女性若想写作，必须有钱和自己的房间——这一论断成为女性主义文学理论的奠基文本，是20世纪最重要的女性主义散文。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "弗朗西斯·斯科特·菲茨杰拉德",
+          "name_en": "F. Scott Fitzgerald",
+          "birth_year": 1896,
+          "death_year": 1940,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "爵士时代，美国梦批判，诗意散文，社会写实",
+          "bio_zh": "美国爵士时代的代言人，以《了不起的盖茨比》定义了1920年代美国富裕阶层的精神空虚与美国梦的幻灭。其生活与创作密不可分，个人的成功与失落都化入了作品之中。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "了不起的盖茨比",
+              "title_en": "The Great Gatsby",
+              "year": 1925,
+              "genre_zh": "小说",
+              "description_zh": "神秘富翁盖茨比为重温旧梦追求戴西的故事，以绿灯意象和衰落的美国梦批判物质主义与阶级幻想，是美国现代文学的经典之作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "夜色温柔",
+              "title_en": "Tender is the Night",
+              "year": 1934,
+              "genre_zh": "小说",
+              "description_zh": "以一对美国夫妇在欧洲的衰落为主线，以细腻笔触描写财富、精神疾病与理想主义的消逝，被认为是菲茨杰拉德最成熟的作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "欧内斯特·海明威",
+          "name_en": "Ernest Hemingway",
+          "birth_year": 1899,
+          "death_year": 1961,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "冰山理论，简洁文体，硬汉形象，地下之流的情感",
+          "bio_zh": "美国现代主义文学的代表人物，1954年诺贝尔文学奖得主。以简洁有力的文体和冰山理论（隐藏的情感意义）创作了一批充满男性气质与战争创伤的经典小说，对20世纪英语写作风格影响巨大。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "老人与海",
+              "title_en": "The Old Man and the Sea",
+              "year": 1952,
+              "genre_zh": "中篇小说",
+              "description_zh": "古巴老渔夫圣地亚哥在大海上独自与大马林鱼搏斗的故事，以寓言方式探讨人与自然、失败中的尊严，是海明威的诺贝尔奖获奖作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "太阳照常升起",
+              "title_en": "The Sun Also Rises",
+              "year": 1926,
+              "genre_zh": "小说",
+              "description_zh": "以一战后流亡欧洲的美国一代为背景，描绘迷失一代的精神空虚与寻找意义的故事，是海明威最重要的长篇小说之一。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "威廉·福克纳",
+          "name_en": "William Faulkner",
+          "birth_year": 1897,
+          "death_year": 1962,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "意识流，南方哥特，非线性叙事，多重视角，历史与种族",
+          "bio_zh": "美国南方文学的代表人物，1949年诺贝尔文学奖得主。以约克纳帕塔法县这一虚构南方地区为背景，创作了一系列探索种族、历史与人类悲剧的实验性小说。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "喧哗与骚动",
+              "title_en": "The Sound and the Fury",
+              "year": 1929,
+              "genre_zh": "小说",
+              "description_zh": "以南方家族康普生家的衰落为主题，用四个不同叙事者（包括智障者）的视角讲述同一故事，是美国意识流小说最重要的实验作品之一。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "我弥留之际",
+              "title_en": "As I Lay Dying",
+              "year": 1930,
+              "genre_zh": "小说",
+              "description_zh": "以本德伦家族运送母亲遗体下葬的艰难旅程为框架，用15个人物的59段内心独白构成，是现代主义多声部叙事的杰作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "马塞尔·普鲁斯特",
+          "name_en": "Marcel Proust",
+          "birth_year": 1871,
+          "death_year": 1922,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "意识流，长句，记忆与时间，感官触发的回忆",
+          "bio_zh": "法国现代主义文学最重要的代表，《追忆似水年华》的作者。以长达约300万字的巨著探索时间、记忆、艺术与社会，以小玛德莱纳饼干的气味触发的记忆为代表，创造了非自愿记忆的文学理论。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "追忆似水年华",
+              "title_en": "In Search of Lost Time",
+              "year": 1913,
+              "genre_zh": "小说",
+              "description_zh": "共7卷约300万字的意识流巨著，以叙述者的记忆探索时间、爱情、嫉妒与艺术创作，是20世纪最重要的文学作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7178",
+              "public_domain": true
+            },
+            {
+              "title_zh": "追忆似水年华（第二卷·在少女花影下）",
+              "title_en": "In Search of Lost Time - In the Shadow of Young Girls in Flower",
+              "year": 1919,
+              "genre_zh": "意识流小说",
+              "description_zh": "《追忆似水年华》第二卷，叙述者进入青春期，迷恋外交官女儿吉尔贝特，又在海滨疗养地邂逅阿尔贝蒂娜等少女群像，以精密的感知描写呈现青春期的爱情发现，获1919年龚古尔文学奖。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "追忆似水年华（第三卷·盖尔芒特那边）",
+              "title_en": "In Search of Lost Time - The Guermantes Way",
+              "year": 1920,
+              "genre_zh": "意识流小说",
+              "description_zh": "《追忆似水年华》第三卷，叙述者进入巴黎上流社会，出入盖尔芒特公爵家的沙龙，以敏锐的讽刺揭示贵族社交圈的虚荣与势利，是普鲁斯特社会批判笔触最犀利的一卷。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "弗朗茨·卡夫卡",
+          "name_en": "Franz Kafka",
+          "birth_year": 1883,
+          "death_year": 1924,
+          "nationality_zh": "奥匈帝国（布拉格）",
+          "nationality_en": "Austro-Hungarian Empire (Prague)",
+          "style_zh": "荒诞现实主义，官僚主义批判，存在主义焦虑，清醒冷静的异化描写",
+          "bio_zh": "奥匈帝国德语作家，现代主义文学最重要的代表之一。以荒诞情境和日常异化描写官僚制度对人的压迫，卡夫卡式已成为描述现代社会荒诞性的通用词汇。生前要求销毁大部分作品，由友人保存出版。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "变形记",
+              "title_en": "The Metamorphosis",
+              "year": 1915,
+              "genre_zh": "中篇小说",
+              "description_zh": "销售员格里高利一夜之间变成巨大甲虫的故事，以荒诞的情境描写现代人的异化、家庭关系与人的尊严，是20世纪被阅读最广的文学作品之一。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/5200",
+              "public_domain": true
+            },
+            {
+              "title_zh": "审判",
+              "title_en": "The Trial",
+              "year": 1925,
+              "genre_zh": "小说",
+              "description_zh": "约瑟夫·K在不知何罪的情况下被捕、受审直至处决的故事，以荒诞的法律机器隐喻现代官僚体制对个人的压迫。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7849",
+              "public_domain": true
+            },
+            {
+              "title_zh": "城堡",
+              "title_en": "The Castle",
+              "year": 1926,
+              "genre_zh": "小说",
+              "description_zh": "土地测量师K不断试图联系城堡当局却总是无法达到目的的故事，是卡夫卡对官僚体制最深刻的长篇探索，未完成遗稿。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7849",
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "赖纳·马利亚·里尔克",
+          "name_en": "Rainer Maria Rilke",
+          "birth_year": 1875,
+          "death_year": 1926,
+          "nationality_zh": "奥匈帝国（布拉格）",
+          "nationality_en": "Austro-Hungarian Empire (Prague)",
+          "style_zh": "象征主义，物诗，神秘主义，语言的极致美感",
+          "bio_zh": "德语文学最重要的现代主义诗人，以《杜伊诺哀歌》和《献给奥菲斯的十四行诗》为代表作。他的诗歌探索存在的神秘与痛苦，以语言的精致和意象的深度著称。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "杜伊诺哀歌",
+              "title_en": "Duino Elegies",
+              "year": 1923,
+              "genre_zh": "哀歌组诗",
+              "description_zh": "10首长诗组成的诗集，探索人类存在的短暂与天使境界的永恒，是德语现代主义诗歌的最高成就之一。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "献给奥菲斯的十四行诗",
+              "title_en": "Sonnets to Orpheus",
+              "year": 1923,
+              "genre_zh": "十四行诗集",
+              "description_zh": "55首十四行诗，以奥菲斯为音乐与诗歌的象征，颂扬赞美与变化，是里尔克同年与《杜伊诺哀歌》一同完成的诗歌双璧。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "托马斯·曼",
+          "name_en": "Thomas Mann",
+          "birth_year": 1875,
+          "death_year": 1955,
+          "nationality_zh": "德国",
+          "nationality_en": "Germany",
+          "style_zh": "象征主义，讽刺，心理分析，德国文化批判，宏大历史叙事",
+          "bio_zh": "德国最重要的现代主义小说家，1929年诺贝尔文学奖得主。以《布登勃鲁克家族》《魔山》《浮士德博士》探索德国资产阶级的衰落、疾病与文化死亡的主题，流亡美国后仍保持对德国文化的深刻反思。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "魔山",
+              "title_en": "The Magic Mountain",
+              "year": 1924,
+              "genre_zh": "小说",
+              "description_zh": "年轻工程师汉斯·卡斯托普赴瑞士山顶疗养院探望表兄，却滞留七年。小说以疗养院为隐喻，深刻剖析第一次世界大战前欧洲资产阶级文明的精神危机与道德迷失。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "布登勃鲁克家族",
+              "title_en": "Buddenbrooks",
+              "year": 1901,
+              "genre_zh": "家族小说",
+              "description_zh": "追溯吕贝克一个商人家族四代的兴衰，探讨现代性对传统价值的侵蚀，曼因此作获1929年诺贝尔文学奖，被誉为德国现实主义与现代主义交汇的里程碑。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "死于威尼斯",
+              "title_en": "Death in Venice",
+              "year": 1912,
+              "genre_zh": "中篇小说",
+              "description_zh": "年迈作家阿申巴赫赴威尼斯疗养，迷恋波兰少年塔齐奥的美貌，最终在霍乱流行中死去。以古典美学为底色，探讨艺术、欲望与死亡的关系。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "芥川龙之介",
+          "name_en": "Ryūnosuke Akutagawa",
+          "birth_year": 1892,
+          "death_year": 1927,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "短篇小说，历史题材，心理分析，精炼文字，怀疑主义",
+          "bio_zh": "日本现代主义短篇小说大师，被誉为\"短篇小说之王\"。以精炼的文笔和深邃的心理洞察著称，作品常以历史为背景探讨人性的复杂与道德的相对性。日本设立\"芥川文学奖\"以纪念其贡献。35岁因\"模糊的不安\"服药自尽。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "罗生门",
+              "title_en": "Rashōmon",
+              "year": 1915,
+              "genre_zh": "短篇小说",
+              "description_zh": "以平安时代末期的荒乱京都为背景，一个失业武士在罗生门下遭遇老妇人拔死人头发，引发对生存与道德底线的思考。黑泽明1950年同名电影使此作享誉全球。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "竹林中",
+              "title_en": "In a Grove",
+              "year": 1922,
+              "genre_zh": "短篇小说",
+              "description_zh": "通过七个目击者与当事人对一桩命案的不同陈述，呈现真相的多义性与人性的自欺，是叙事相对主义的经典文本，黑泽明《罗生门》电影的主要故事来源。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "地狱变",
+              "title_en": "Hell Screen",
+              "year": 1918,
+              "genre_zh": "短篇小说",
+              "description_zh": "画师良秀为完成描绘地狱的屏风画，亲眼目睹爱女被焚烧，却因此完成了毕生杰作。探讨艺术极致追求与人伦道德之间的深刻张力。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "川端康成",
+          "name_en": "Yasunari Kawabata",
+          "birth_year": 1899,
+          "death_year": 1972,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "物哀美学，意识流，极简主义，日本传统美，孤独与虚无",
+          "bio_zh": "日本第一位诺贝尔文学奖得主（1968年），以融合日本传统美学与西方现代主义的独特风格著称。作品常以孤独、无常、物哀为主题，展现日本传统之美在现代化冲击下的忧伤与坚韧。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "雪国",
+              "title_en": "Snow Country",
+              "year": 1937,
+              "genre_zh": "小说",
+              "description_zh": "东京纨绔子弟岛村数次前往雪国温泉乡，与艺伎驹子和神秘少女叶子之间展开一段无望之恋。以纯粹的物哀之美描绘虚无的情感，被誉为日本近代文学的极致之作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "古都",
+              "title_en": "The Old Capital",
+              "year": 1962,
+              "genre_zh": "小说",
+              "description_zh": "以京都为背景，描写从小被遗弃的苗子与孪生姐妹千重子重逢的故事，以精美的笔触呈现传统京都的节日与手工业文化，是对消逝的日本古典美的深情挽歌。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "伊豆的舞女",
+              "title_en": "The Izu Dancer",
+              "year": 1926,
+              "genre_zh": "中篇小说",
+              "description_zh": "一个孤独的高中生在伊豆旅行中遇见巡回演出的舞女，产生纯洁的情愫。以清新细腻的笔触描绘青春期的忧郁与初恋的美好，是川端早期最广为人知的作品。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "鲁迅",
+          "name_en": "Lu Xun",
+          "birth_year": 1881,
+          "death_year": 1936,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "批判现实主义，讽刺，白话文，国民性批判，短篇小说",
+          "bio_zh": "中国现代文学之父，\"五四\"新文化运动的旗手。弃医从文，以犀利的笔锋解剖中国国民性的弱点与封建礼教的吃人本质。《狂人日记》是中国第一篇现代白话小说，对20世纪中国文学影响深远。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "狂人日记",
+              "title_en": "A Madman's Diary",
+              "year": 1918,
+              "genre_zh": "短篇小说",
+              "description_zh": "中国第一篇现代白话短篇小说。以一个\"狂人\"的视角揭露中国传统礼教\"吃人\"的本质，借鉴果戈里同名小说的形式，开创了中国现代文学的新纪元。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "阿Q正传",
+              "title_en": "The True Story of Ah Q",
+              "year": 1921,
+              "genre_zh": "中篇小说",
+              "description_zh": "以流浪雇农阿Q的悲剧命运讽刺中国国民性中的\"精神胜利法\"——以自我欺骗代替真实抗争的心理机制，是20世纪中国文学最具国际影响力的作品之一。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "呐喊",
+              "title_en": "Call to Arms",
+              "year": 1923,
+              "genre_zh": "短篇小说集",
+              "description_zh": "鲁迅第一部短篇小说集，收录《狂人日记》《孔乙己》《药》《故乡》《阿Q正传》等14篇，全面展示了其对中国封建社会与国民精神的深刻批判。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "老舍",
+          "name_en": "Lao She",
+          "birth_year": 1899,
+          "death_year": 1966,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "北京方言，幽默讽刺，市井平民，现实主义，话剧",
+          "bio_zh": "中国现代著名作家和剧作家，以描写北京市民生活著称，有\"人民艺术家\"之誉。擅长用地道的北京话塑造底层小人物，作品兼具幽默与悲悯。文化大革命中受迫害，投太平湖自尽。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "骆驼祥子",
+              "title_en": "Rickshaw Boy",
+              "year": 1937,
+              "genre_zh": "小说",
+              "description_zh": "北京人力车夫祥子三起三落的悲剧命运，展示旧中国城市底层劳动者在黑暗社会中挣扎与堕落的命运，是中国现代文学中最重要的批判现实主义作品之一。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "茶馆",
+              "title_en": "Teahouse",
+              "year": 1957,
+              "genre_zh": "话剧",
+              "description_zh": "以北京裕泰茶馆为场景，通过三个历史时期（清末、民初、抗战后）茶馆的兴衰，展示半个世纪中国社会的沧桑巨变，被誉为中国话剧史上的\"里程碑\"。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "四世同堂",
+              "title_en": "Four Generations Under One Roof",
+              "year": 1944,
+              "genre_zh": "长篇小说",
+              "description_zh": "以北平沦陷时期祁家四代人的生活为线索，描写北平普通市民在日本占领下的苦难、挣扎与抗争，是老舍规模最大、内容最丰富的作品。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "沈从文",
+          "name_en": "Shen Congwen",
+          "birth_year": 1902,
+          "death_year": 1988,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "乡土文学，湘西风情，诗意散文，人性颂扬，边城意象",
+          "bio_zh": "中国现代文学中乡土写作的代表人物，以描绘湘西边地风土人情著称。作品充满田园诗意与对人性美的颂扬，与同时代的政治化写作形成鲜明对比。1988年曾被提名诺贝尔文学奖，后因去世而无缘。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "边城",
+              "title_en": "Border Town",
+              "year": 1934,
+              "genre_zh": "中篇小说",
+              "description_zh": "湘西小城茶峒渡船老人与孙女翠翠的故事，以诗意的笔调描绘原始纯朴的边地人情与翠翠朦胧的初恋，是中国现代文学中最美的田园牧歌。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "湘行散记",
+              "title_en": "Xiang Journey",
+              "year": 1936,
+              "genre_zh": "散文集",
+              "description_zh": "作者1934年回故乡湘西途中所写的散文，记录沿途所见的山水风物与船夫水手的生活，文字优美，充满对故土的深情。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        },
+        {
+          "name_zh": "拉宾德拉纳特·泰戈尔",
+          "name_en": "Rabindranath Tagore",
+          "birth_year": 1861,
+          "death_year": 1941,
+          "nationality_zh": "印度（孟加拉）",
+          "nationality_en": "India (Bengal)",
+          "style_zh": "抒情诗，神秘主义，人道主义，孟加拉语文学，泛神论",
+          "bio_zh": "亚洲第一位诺贝尔文学奖得主（1913年），印度近现代最伟大的诗人、哲学家、教育家。以《吉檀迦利》的英译本震动西方文坛，作品融合印度古典传统与近代人道主义精神，对印度独立运动也有深刻影响。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "吉檀迦利",
+              "title_en": "Gitanjali",
+              "year": 1910,
+              "genre_zh": "抒情诗集",
+              "description_zh": "意为\"献给神的歌\"，收录103首抒情短诗，以孟加拉语写成，泰戈尔自译英文版于1912年出版后引起轰动，成为其获得诺贝尔文学奖的主要依据。诗中充满对神的虔敬与对生命的颂扬。",
+              "gutenberg_url": "https://www.gutenberg.org/ebooks/7164",
+              "public_domain": true
+            },
+            {
+              "title_zh": "戈拉",
+              "title_en": "Gora",
+              "year": 1910,
+              "genre_zh": "小说",
+              "description_zh": "以印度民族运动为背景，通过主角戈拉对印度教正统与殖民现代性的复杂态度，深刻探讨身份认同、宗教与民族主义问题，是泰戈尔最重要的长篇小说。",
+              "gutenberg_url": null,
+              "public_domain": true
+            },
+            {
+              "title_zh": "家庭与世界",
+              "title_en": "The Home and the World",
+              "year": 1916,
+              "genre_zh": "小说",
+              "description_zh": "通过一对夫妇与民族主义活动家之间的三角关系，批判了激进民族主义的危险性，探讨个人情感与政治理想之间的张力。",
+              "gutenberg_url": null,
+              "public_domain": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postmodern",
+      "name_zh": "后现代与当代文学",
+      "name_en": "Postmodern & Contemporary Literature",
+      "period": "1945年 - 今",
+      "start_year": 1945,
+      "end_year": 2026,
+      "description_zh": "二战后的文学进入多元化、全球化时代。后现代主义颠覆宏大叙事，实验叙事技巧；拉丁美洲魔幻现实主义将神奇与现实融为一体；非洲文学在后殖民语境中重建民族身份；亚洲文学在现代化与传统的张力中寻求自我表达。这一时期见证了诺贝尔文学奖向全球南方的拓展，文学边界与经典体系被不断重写。",
+      "color": "#8B5CF6",
+      "regions": [
+        "拉丁美洲",
+        "美国",
+        "法国",
+        "日本",
+        "非洲",
+        "中国",
+        "东欧"
+      ],
+      "movements": [
+        {
+          "name_zh": "魔幻现实主义",
+          "name_en": "Magical Realism",
+          "description_zh": "源自拉丁美洲，将超自然元素无缝融入日常现实叙述，以马尔克斯、博尔赫斯为代表，影响遍及全球文学。"
+        },
+        {
+          "name_zh": "后现代主义",
+          "name_en": "Postmodernism",
+          "description_zh": "颠覆宏大叙事与确定性真理，借助元小说、互文性、碎片化叙事等技巧，质疑语言和现实的稳定性。"
+        },
+        {
+          "name_zh": "存在主义文学",
+          "name_en": "Existentialist Literature",
+          "description_zh": "以加缪、萨特为代表，探讨人在荒诞世界中的自由、责任与意义，深刻影响了战后欧洲和全球文学思潮。"
+        },
+        {
+          "name_zh": "后殖民文学",
+          "name_en": "Postcolonial Literature",
+          "description_zh": "来自非洲、亚洲、加勒比海的作家重写殖民历史，重建本土身份与文化记忆，对抗西方中心主义的文学叙事。"
+        }
+      ],
+      "authors": [
+        {
+          "name_zh": "加夫列尔·加西亚·马尔克斯",
+          "name_en": "Gabriel García Márquez",
+          "birth_year": 1927,
+          "death_year": 2014,
+          "nationality_zh": "哥伦比亚",
+          "nationality_en": "Colombia",
+          "style_zh": "魔幻现实主义，家族史诗，拉丁美洲政治寓言，神话叙事",
+          "bio_zh": "20世纪拉丁美洲最伟大的作家，1982年诺贝尔文学奖得主。以《百年孤独》奠定魔幻现实主义的里程碑地位，将哥伦比亚加勒比海岸的神话传说、历史暴力与家族命运熔为一炉，创造出\"马孔多\"这一永恒的文学地标。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "百年孤独",
+              "title_en": "One Hundred Years of Solitude",
+              "year": 1967,
+              "genre_zh": "魔幻现实主义小说",
+              "description_zh": "布恩迪亚家族七代人在马孔多镇的兴衰史，以神话般的笔调编织拉丁美洲的历史与文化，被誉为20世纪最重要的西班牙语文学作品，开创了魔幻现实主义小说的新纪元。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "霍乱时期的爱情",
+              "title_en": "Love in the Time of Cholera",
+              "year": 1985,
+              "genre_zh": "小说",
+              "description_zh": "弗洛伦蒂诺·阿里萨等待初恋费尔米娜·达萨长达五十年，终在两人暮年重燃爱火。以加勒比海港城为背景，探讨爱情、衰老与死亡，被称为\"所有时代最伟大的爱情故事\"。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "枯枝败叶",
+              "title_en": "Leaf Storm",
+              "year": 1955,
+              "genre_zh": "中篇小说",
+              "description_zh": "马尔克斯第一部小说，已初步呈现马孔多世界的雏形。通过三个人物对一桩葬礼的回忆，探讨孤独、尊严与社区的道德记忆。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "豪尔赫·路易斯·博尔赫斯",
+          "name_en": "Jorge Luis Borges",
+          "birth_year": 1899,
+          "death_year": 1986,
+          "nationality_zh": "阿根廷",
+          "nationality_en": "Argentina",
+          "style_zh": "元小说，迷宫叙事，百科全书式虚构，梦境与现实，无限性",
+          "bio_zh": "20世纪最具独创性的拉丁美洲作家，后现代文学的先驱。以短篇小说和散文诗探索无限、迷宫、镜像、时间循环等哲学命题，对博纳文图拉、品钦、卡尔维诺等后世作家影响深远。虽未获诺贝尔奖，却被公认为20世纪最重要的文学声音之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "小径分叉的花园",
+              "title_en": "The Garden of Forking Paths",
+              "year": 1941,
+              "genre_zh": "短篇小说集",
+              "description_zh": "收录博尔赫斯早期代表作，以精妙的推理和哲学思辨构建迷宫般的叙事迷宫，标题作品以侦探小说形式探讨时间的多重可能性，是后现代叙事的奠基之作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "虚构集",
+              "title_en": "Ficciones",
+              "year": 1944,
+              "genre_zh": "短篇小说集",
+              "description_zh": "博尔赫斯最重要的短篇小说集，包含《巴别图书馆》《皮埃尔·梅纳尔，〈堂吉诃德〉的作者》等经典，以百科全书式的虚构颠覆真实与虚构的界限。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "阿莱夫",
+              "title_en": "The Aleph",
+              "year": 1949,
+              "genre_zh": "短篇小说集",
+              "description_zh": "以标题作《阿莱夫》为代表，\"阿莱夫\"是包含宇宙所有点的神秘空间，博尔赫斯借此探索全知、记忆与无限的哲学命题。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "杰罗姆·大卫·塞林格",
+          "name_en": "J. D. Salinger",
+          "birth_year": 1919,
+          "death_year": 2010,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "青少年叙事视角，反叛精神，口语化独白，疏离感，纯真追求",
+          "bio_zh": "美国战后最重要的小说家之一，《麦田里的守望者》成为20世纪英语文学的标志性作品，影响了数代青少年读者和反文化运动。其后长期隐居，拒绝出版，成为文学史上神秘主义的象征。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "麦田里的守望者",
+              "title_en": "The Catcher in the Rye",
+              "year": 1951,
+              "genre_zh": "小说",
+              "description_zh": "16岁的霍尔顿·考菲尔德被学校开除后独自游荡纽约的故事，以第一人称口语独白展现青少年的疏离、反叛与对\"虚伪\"成人世界的拒斥，是战后美国文学的里程碑。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "九故事",
+              "title_en": "Nine Stories",
+              "year": 1953,
+              "genre_zh": "短篇小说集",
+              "description_zh": "收录九篇短篇小说，包括著名的《为艾斯美而作》，以禅宗公案式的开篇和对二战创伤的隐秘呈现，展示塞林格精湛的短篇叙事技巧。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "托妮·莫里森",
+          "name_en": "Toni Morrison",
+          "birth_year": 1931,
+          "death_year": 2019,
+          "nationality_zh": "美国",
+          "nationality_en": "United States",
+          "style_zh": "非裔美国文学，历史创伤，黑人女性视角，神话叙事，意识流",
+          "bio_zh": "美国非裔女作家，1993年诺贝尔文学奖得主，首位获此奖的非裔美国人。以充满诗意与力量的笔触书写美国黑人的历史创伤与身份认同，《宠儿》被认为是20世纪美国最重要的小说之一。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "宠儿",
+              "title_en": "Beloved",
+              "year": 1987,
+              "genre_zh": "小说",
+              "description_zh": "基于真实历史事件，描写逃亡奴隶塞丝为使女儿免遭奴役而亲手将其杀死，此后女儿的鬼魂回来纠缠她。深刻探讨美国奴隶制的历史创伤与黑人母性的极端处境，获1988年普利策奖。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "所罗门之歌",
+              "title_en": "Song of Solomon",
+              "year": 1977,
+              "genre_zh": "小说",
+              "description_zh": "密尔克曼·戴德追寻家族历史的成长之旅，融合非裔美国民间传说与神话，探索黑人男性身份认同、家族记忆与文化根源，获美国国家图书评论奖。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "最蓝的眼睛",
+              "title_en": "The Bluest Eye",
+              "year": 1970,
+              "genre_zh": "小说",
+              "description_zh": "莫里森处女作，讲述一个渴望拥有蓝色眼睛的黑人小女孩佩科拉的悲剧，以此批判白人审美标准对黑人女性自我认同的摧残。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "三岛由纪夫",
+          "name_en": "Yukio Mishima",
+          "birth_year": 1925,
+          "death_year": 1970,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "唯美主义，日本传统美，死亡崇拜，民族主义，悲剧意识",
+          "bio_zh": "日本战后最具争议的文学天才，以极端唯美主义与死亡美学著称。小说、戏剧、散文均有极高成就，曾多次被提名诺贝尔文学奖。1970年在东京自卫队总部切腹自尽，以死亡完成了其生命的最后\"创作\"。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "金阁寺",
+              "title_en": "The Temple of the Golden Pavilion",
+              "year": 1956,
+              "genre_zh": "小说",
+              "description_zh": "以1950年焚毁金阁寺的真实事件为基础，描写口吃僧侣溝口对美的极端崇拜与仇恨，探讨美的本质、虚无与毁灭欲望，是三岛最重要的作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "潮骚",
+              "title_en": "The Sound of Waves",
+              "year": 1954,
+              "genre_zh": "小说",
+              "description_zh": "以日本小渔岛为背景，描写渔夫新治与美丽富家女初江之间纯洁的爱情故事，是三岛作品中罕见的明朗之作，被称为日本现代版《达芙妮与克罗伊》。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "丰饶之海",
+              "title_en": "The Sea of Fertility",
+              "year": 1970,
+              "genre_zh": "四部曲小说",
+              "description_zh": "三岛的绝笔四部曲（《春雪》《奔马》《晓寺》《天人五衰》），以轮回转世为线索跨越百年历史，探讨日本精神的嬗变与虚无，于自尽当日寄出最后一卷手稿。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "村上春树",
+          "name_en": "Haruki Murakami",
+          "birth_year": 1949,
+          "death_year": null,
+          "nationality_zh": "日本",
+          "nationality_en": "Japan",
+          "style_zh": "都市孤独，魔幻现实，流行文化，意识流，存在主义",
+          "bio_zh": "当代日本最具国际影响力的作家，以融合西方流行文化与日本都市孤独感的独特风格著称。作品被译成50多种语言，是迄今为止最具全球读者基础的日本作家，多次被提名诺贝尔文学奖。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "挪威的森林",
+              "title_en": "Norwegian Wood",
+              "year": 1987,
+              "genre_zh": "小说",
+              "description_zh": "以1960年代日本学生运动为背景，青年渡边彻在死亡阴影下与两位截然不同的女性之间的爱情故事。以甲壳虫乐队歌曲为名，弥漫着青春期的伤感与对逝去的告别。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "1Q84",
+              "title_en": "1Q84",
+              "year": 2009,
+              "genre_zh": "魔幻现实主义小说",
+              "description_zh": "以平行世界1Q84（有两个月亮的日本1984年）为舞台，交织收费站收税员青豆与作家天吾的命运，融合宗教邪教、家庭暴力与存在追问，是村上迄今最宏大的作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "世界尽头与冷酷仙境",
+              "title_en": "Hard-Boiled Wonderland and the End of the World",
+              "year": 1985,
+              "genre_zh": "科幻小说",
+              "description_zh": "双线叙事交替推进：一条发生在反乌托邦的未来东京，另一条在封闭的梦境之城。探索自我、记忆与意识的本质，是村上早期最具哲学深度的作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "阿尔贝·加缪",
+          "name_en": "Albert Camus",
+          "birth_year": 1913,
+          "death_year": 1960,
+          "nationality_zh": "法国（阿尔及利亚出生）",
+          "nationality_en": "France (born Algeria)",
+          "style_zh": "荒诞主义，存在主义，地中海意象，道德哲学，简约文风",
+          "bio_zh": "法国存在主义与荒诞哲学的代表人物，1957年诺贝尔文学奖得主。以小说、戏剧和哲学论文探讨荒诞处境中的人类尊严与反抗，《局外人》与《西西弗神话》成为20世纪哲学文学的经典文本。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "局外人",
+              "title_en": "The Stranger",
+              "year": 1942,
+              "genre_zh": "小说",
+              "description_zh": "阿尔及利亚青年默尔索在母亲去世后无动于衷，随后射杀阿拉伯人被判死刑，拒绝忏悔。以极简主义叙事呈现\"荒诞人\"对社会道德编码的疏离与反抗，是存在主义文学的最高成就之一。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "鼠疫",
+              "title_en": "The Plague",
+              "year": 1947,
+              "genre_zh": "小说",
+              "description_zh": "阿尔及利亚奥兰市爆发鼠疫，里厄医生带领市民与死亡抗争。以瘟疫为隐喻，探讨在荒诞的集体灾难中人类的连带责任与道德抉择。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "西西弗神话",
+              "title_en": "The Myth of Sisyphus",
+              "year": 1942,
+              "genre_zh": "哲学随笔",
+              "description_zh": "以西西弗推石上山的神话为核心，系统阐述加缪的荒诞哲学：生命无意义，但人必须在此认知中反抗并想象自己幸福，是20世纪最重要的哲学随笔之一。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "让-保尔·萨特",
+          "name_en": "Jean-Paul Sartre",
+          "birth_year": 1905,
+          "death_year": 1980,
+          "nationality_zh": "法国",
+          "nationality_en": "France",
+          "style_zh": "存在主义，哲学小说，戏剧，政治介入，自由意志",
+          "bio_zh": "法国存在主义哲学与文学的领袖，以\"存在先于本质\"的命题重塑战后欧洲思想。1964年被授予诺贝尔文学奖，但以\"作家不应接受官方荣誉\"为由拒绝领奖，成为文学史上著名的拒奖事件。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "恶心",
+              "title_en": "Nausea",
+              "year": 1938,
+              "genre_zh": "哲学小说",
+              "description_zh": "历史学家洛根丁在布维尔小城突然对存在本身产生强烈的恶心感，以日记体呈现存在主义的核心体验：偶然性、荒诞与自由的沉重，是萨特存在主义的文学奠基之作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "禁闭",
+              "title_en": "No Exit",
+              "year": 1944,
+              "genre_zh": "戏剧",
+              "description_zh": "三个死者被关在一间普通房间里互相折磨，从中诞生了萨特最著名的格言\"他人即地狱\"。以极简戏剧形式呈现存在主义关于自由、注视与他者的核心命题。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "存在与虚无",
+              "title_en": "Being and Nothingness",
+              "year": 1943,
+              "genre_zh": "哲学论著",
+              "description_zh": "萨特存在主义哲学的主要论著，系统阐述自在存在与自为存在的区别、自欺、注视与自由的问题，是20世纪欧陆哲学最重要的文本之一。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "渥雷·索因卡",
+          "name_en": "Wole Soyinka",
+          "birth_year": 1934,
+          "death_year": null,
+          "nationality_zh": "尼日利亚",
+          "nationality_en": "Nigeria",
+          "style_zh": "约鲁巴神话，后殖民戏剧，政治讽刺，非洲传统与现代融合",
+          "bio_zh": "非洲第一位诺贝尔文学奖得主（1986年），尼日利亚剧作家、诗人与政治活动家。以约鲁巴神话与传统为基础，融合西方戏剧传统，批判殖民主义与独裁政治。曾因反对比亚法拉战争被尼日利亚政府囚禁两年。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "狮子与宝石",
+              "title_en": "The Lion and the Jewel",
+              "year": 1959,
+              "genre_zh": "戏剧",
+              "description_zh": "以约鲁巴村落为背景，围绕村中美女西迪在传统酋长与现代化学校教师之间的抉择，以幽默讽刺探讨非洲传统与现代化的冲突，是索因卡最广为人知的早期作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "路",
+              "title_en": "The Road",
+              "year": 1965,
+              "genre_zh": "戏剧",
+              "description_zh": "以尼日利亚公路为背景，教授领导一群失业司机在\"词\"中寻找死亡的意义。融合约鲁巴神话、基督教意象与存在主义，是索因卡最具哲学深度的剧作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "阿凯：童年岁月",
+              "title_en": "Aké: The Years of Childhood",
+              "year": 1981,
+              "genre_zh": "自传",
+              "description_zh": "索因卡对自己在尼日利亚约鲁巴社区度过的童年的回忆录，以孩童视角呈现殖民时代尼日利亚的生活图景，文字优美，是非洲文学重要的自传体作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "钦努阿·阿契贝",
+          "name_en": "Chinua Achebe",
+          "birth_year": 1930,
+          "death_year": 2013,
+          "nationality_zh": "尼日利亚",
+          "nationality_en": "Nigeria",
+          "style_zh": "后殖民文学，伊博族文化，现实主义，殖民批判，英语非洲文学",
+          "bio_zh": "被誉为\"非洲现代文学之父\"，《瓦解》是非洲文学史上最广泛阅读的作品，也是后殖民文学的奠基之作。以英语书写非洲传统社会在殖民冲击下的崩解，开创了非洲英语小说的传统，影响了整整一代非洲作家。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "瓦解",
+              "title_en": "Things Fall Apart",
+              "year": 1958,
+              "genre_zh": "小说",
+              "description_zh": "伊博族勇士奥孔克沃见证尼日利亚传统社会在英国殖民者到来后的崩解，最终在绝望中自尽。以伊博族谚语与传统为基底，从非洲内部视角书写殖民史，已被译成50多种语言。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "动荡",
+              "title_en": "No Longer at Ease",
+              "year": 1960,
+              "genre_zh": "小说",
+              "description_zh": "《瓦解》的续集，奥孔克沃之孙奥比回到独立前夕的尼日利亚担任公务员，在传统与现代、腐败与理想之间挣扎，最终因受贿被捕，反映了后殖民非洲精英阶层的困境。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "神箭",
+              "title_en": "Arrow of God",
+              "year": 1964,
+              "genre_zh": "小说",
+              "description_zh": "伊博部落祭司埃泽乌卢在殖民权威与传统神权之间的政治博弈中走向毁灭，被认为是阿契贝艺术成就最高的作品，深刻探讨权力、信仰与文化碰撞。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "莫言",
+          "name_en": "Mo Yan",
+          "birth_year": 1955,
+          "death_year": null,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "魔幻现实主义，山东高密风土，历史暴力，民间叙事，感官描写",
+          "bio_zh": "中国首位诺贝尔文学奖本土得主（2012年），以融合中国民间传说与西方魔幻现实主义的独特风格著称。以家乡山东高密为文学王国，通过历史暴力与肉身叙事重构20世纪中国的苦难史。诺贝尔委员会称其以\"魔幻现实主义融合了民间故事、历史与现代\"。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "红高粱家族",
+              "title_en": "Red Sorghum",
+              "year": 1987,
+              "genre_zh": "小说",
+              "description_zh": "以山东高密的红高粱地为背景，通过外祖父母辈的传奇故事叙述抗日战争时期的民间英雄主义与原始生命力。张艺谋1987年将其改编为同名电影，获柏林金熊奖。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "丰乳肥臀",
+              "title_en": "Big Breasts and Wide Hips",
+              "year": 1995,
+              "genre_zh": "小说",
+              "description_zh": "以母亲上官鲁氏为核心，通过一个家族在20世纪中国历次政治运动中的苦难史，以肉身与大地为隐喻歌颂母性与生命力，是莫言规模最宏大的作品。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "生死疲劳",
+              "title_en": "Life and Death Are Wearing Me Out",
+              "year": 2006,
+              "genre_zh": "小说",
+              "description_zh": "地主西门闹在1950年代被枪决后，历经驴、牛、猪、狗、猴等六道轮回，见证高密东北乡从土改到改革开放的历史变迁，以佛教六道轮回的奇特结构展现50年中国农村史。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "余华",
+          "name_en": "Yu Hua",
+          "birth_year": 1960,
+          "death_year": null,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "先锋小说，苦难叙事，黑色幽默，极简主义，中国当代史",
+          "bio_zh": "中国当代最重要的先锋作家之一，以冷静残酷的笔调书写中国历史与现实的苦难。《活着》《许三观卖血记》等作品在国际上广受赞誉，被译成数十种语言，是当代中国文学走向世界的代表人物。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "活着",
+              "title_en": "To Live",
+              "year": 1993,
+              "genre_zh": "小说",
+              "description_zh": "农民富贵历经解放战争、大跃进、文化大革命，亲历所有亲人相继死去，却仍顽强地活着。以极度克制的笔调讲述人在历史重压下的苦难与韧性，是余华最重要的作品，张艺谋将其改编为电影。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "许三观卖血记",
+              "title_en": "Chronicle of a Blood Merchant",
+              "year": 1995,
+              "genre_zh": "小说",
+              "description_zh": "小城男人许三观以卖血换钱度过一次次生活危机，将卖血与人生的重大时刻绑定，以荒诞的重复结构展现中国底层民众在政治运动中的生存智慧与尊严。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "兄弟",
+              "title_en": "Brothers",
+              "year": 2005,
+              "genre_zh": "小说",
+              "description_zh": "两兄弟李光头与宋钢从文化大革命到改革开放的人生史诗，以极端对比呈现中国社会在短短三十年间发生的天翻地覆的变化，是余华对当代中国历史的最宏观书写。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        },
+        {
+          "name_zh": "王小波",
+          "name_en": "Wang Xiaobo",
+          "birth_year": 1952,
+          "death_year": 1997,
+          "nationality_zh": "中国",
+          "nationality_en": "China",
+          "style_zh": "自由主义，黑色幽默，情欲书写，智识反叛，文革批判",
+          "bio_zh": "中国当代最具独创性的自由主义作家，以对文化大革命的黑色幽默解构和对个体自由与情欲的大胆书写，成为中国当代文学中的异类天才。生前未获应有认可，死后被誉为\"中国的卡夫卡\"，在年轻知识分子中具有巨大的精神影响力。",
+          "portrait_placeholder": true,
+          "works": [
+            {
+              "title_zh": "黄金时代",
+              "title_en": "The Golden Age",
+              "year": 1992,
+              "genre_zh": "小说",
+              "description_zh": "以文化大革命为背景，王二与陈清扬在云南插队时期的情爱故事，以坦率的情欲书写颠覆革命话语，是王小波\"时代三部曲\"的首部，也是其最广为人知的代表作。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "白银时代",
+              "title_en": "The Silver Age",
+              "year": 1997,
+              "genre_zh": "科幻小说",
+              "description_zh": "\"时代三部曲\"之二，以未来反乌托邦社会为背景，一位作家试图在极权管制下维持创作自由，通过科幻外壳深刻批判中国现实的权力压抑。",
+              "gutenberg_url": null,
+              "public_domain": false
+            },
+            {
+              "title_zh": "沉默的大多数",
+              "title_en": "The Silent Majority",
+              "year": 1997,
+              "genre_zh": "杂文集",
+              "description_zh": "王小波生前出版的最重要杂文集，以理性、幽默的笔调批判中国社会的反智主义、意识形态压抑与文化保守主义，是中国当代自由主义思想的重要文本。",
+              "gutenberg_url": null,
+              "public_domain": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
